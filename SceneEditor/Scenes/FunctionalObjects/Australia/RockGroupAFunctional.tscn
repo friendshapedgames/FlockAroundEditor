@@ -10,7 +10,7 @@ data = PackedVector3Array(0, -0.9051, -1, 0.866, 1, -0.5, 0, 1, -1, 0, -0.9051, 
 
 [node name="RockGroupA" parent="." unique_id=618782013 instance=ExtResource("1_603b2")]
 
-[node name="collidermesh" parent="RockGroupA" index="1" unique_id=878828056]
+[node name="collidermesh" parent="RockGroupA" index="1" unique_id=1428640956]
 visible = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockGroupA/collidermesh" index="0" unique_id=488784696]

@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bkn6r8x2lw2ep"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkn6r8x2lw2ep"]
 
 [ext_resource type="Texture2D" uid="uid://b3b1gsfww5fj5" path="res://Art/Decorations/GrassB.png" id="1_f2ikl"]
 

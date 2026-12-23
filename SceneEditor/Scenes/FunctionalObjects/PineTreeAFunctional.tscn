@@ -1,4 +1,4 @@
-[gd_scene load_steps=87 format=4 uid="uid://cc3786hbrljvv"]
+[gd_scene format=4 uid="uid://cc3786hbrljvv"]
 
 [ext_resource type="Script" uid="uid://db0oqlwb13bie" path="res://Scripts/BirdAi/TreeHangoutParent.cs" id="1_h0ti7"]
 [ext_resource type="Texture2D" uid="uid://4fr7qpx6gjff" path="res://Art/Textures/PineLEavesSnow.png" id="1_ilm8p"]
@@ -861,621 +861,595 @@ radius = 0.17773438
 height = 0.28795266
 radius = 0.13867188
 
-[node name="PineTreeAFunctional" type="Node3D"]
+[node name="PineTreeAFunctional" type="Node3D" unique_id=1472850983]
 script = ExtResource("1_h0ti7")
 
-[node name="Leaves" type="Node3D" parent="."]
+[node name="Leaves" type="Node3D" parent="." unique_id=1102990894]
 
-[node name="Leaves1" type="Sprite3D" parent="Leaves"]
+[node name="Leaves1" type="Sprite3D" parent="Leaves" unique_id=824069097]
 transform = Transform3D(-0.022959111, 0, -0.097328715, 0, 0.1, 0, 0.097328715, 0, -0.022959111, 2.2353907, 1.6660752, -0.15033042)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves21" type="Sprite3D" parent="Leaves"]
+[node name="Leaves21" type="Sprite3D" parent="Leaves" unique_id=1651541592]
 transform = Transform3D(-0.022959111, 0, -0.097328715, 0, 0.1, 0, 0.097328715, 0, -0.022959111, 1.2230265, 4.205718, 0.13869637)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves26" type="Sprite3D" parent="Leaves"]
+[node name="Leaves26" type="Sprite3D" parent="Leaves" unique_id=1319827687]
 transform = Transform3D(-0.017219335, 0, -0.07299654, 0, 0.075, 0, 0.07299654, 0, -0.017219335, 0.3384446, 7.735581, 0.27667958)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves27" type="Sprite3D" parent="Leaves"]
+[node name="Leaves27" type="Sprite3D" parent="Leaves" unique_id=1726953330]
 transform = Transform3D(-0.017219335, 0, -0.07299654, 0, 0.075, 0, 0.07299654, 0, -0.017219335, -0.271819, 7.735581, -0.30986923)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves42" type="Sprite3D" parent="Leaves"]
+[node name="Leaves42" type="Sprite3D" parent="Leaves" unique_id=1945302768]
 transform = Transform3D(-0.017219335, 0, -0.07299654, 0, 0.075, 0, 0.07299654, 0, -0.017219335, 0.22016013, 7.4385705, -0.5345424)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves28" type="Sprite3D" parent="Leaves"]
+[node name="Leaves28" type="Sprite3D" parent="Leaves" unique_id=169098831]
 transform = Transform3D(-0.017219335, 0, -0.07299654, 0, 0.075, 0, 0.07299654, 0, -0.017219335, -0.18466622, 7.735581, 0.34937364)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves29" type="Sprite3D" parent="Leaves"]
+[node name="Leaves29" type="Sprite3D" parent="Leaves" unique_id=877926998]
 transform = Transform3D(-0.017219335, 0, -0.07299654, 0, 0.075, 0, 0.07299654, 0, -0.017219335, -0.011562914, 8.327489, -0.05318117)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves16" type="Sprite3D" parent="Leaves"]
+[node name="Leaves16" type="Sprite3D" parent="Leaves" unique_id=79736631]
 transform = Transform3D(-0.03329072, 0, -0.14112665, 0, 0.14500001, 0, 0.14112665, 0, -0.03329072, 0.7866149, 3.106631, -0.39197677)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves2" type="Sprite3D" parent="Leaves"]
+[node name="Leaves2" type="Sprite3D" parent="Leaves" unique_id=2831086]
 transform = Transform3D(-0.03329072, 0, -0.14112665, 0, 0.14500001, 0, 0.14112665, 0, -0.03329072, 1.404643, 1.9841776, -0.18591022)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves15" type="Sprite3D" parent="Leaves"]
+[node name="Leaves15" type="Sprite3D" parent="Leaves" unique_id=121505044]
 transform = Transform3D(-0.022959111, 0, -0.097328715, 0, 0.1, 0, 0.097328715, 0, -0.022959111, 1.7034972, 2.7857141, -0.77053565)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves3" type="Sprite3D" parent="Leaves"]
+[node name="Leaves3" type="Sprite3D" parent="Leaves" unique_id=1662160782]
 transform = Transform3D(-0.03329072, 0, -0.14112665, 0, 0.14500001, 0, 0.14112665, 0, -0.03329072, 0.68751013, 2.1456237, -0.01853329)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves4" type="Sprite3D" parent="Leaves"]
+[node name="Leaves4" type="Sprite3D" parent="Leaves" unique_id=478345131]
 transform = Transform3D(0.094770156, 0, -0.03191579, 0, 0.1, 0, 0.03191579, 0, 0.094770156, 0.11740881, 1.1086049, -2.147366)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves5" type="Sprite3D" parent="Leaves"]
+[node name="Leaves5" type="Sprite3D" parent="Leaves" unique_id=635478266]
 transform = Transform3D(0.13741672, 0, -0.04627789, 0, 0.14499998, 0, 0.04627789, 0, 0.13741672, 0.004683703, 1.4267073, -1.3235333)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves6" type="Sprite3D" parent="Leaves"]
+[node name="Leaves6" type="Sprite3D" parent="Leaves" unique_id=349420526]
 transform = Transform3D(0.13741672, 0, -0.04627789, 0, 0.14499998, 0, 0.04627789, 0, 0.13741672, 0.10460654, 1.5881534, -0.5939374)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves17" type="Sprite3D" parent="Leaves"]
+[node name="Leaves17" type="Sprite3D" parent="Leaves" unique_id=889401444]
 transform = Transform3D(0.094770156, 0, -0.03191579, 0, 0.1, 0, 0.03191579, 0, 0.094770156, 0.43739888, 3.3132305, -1.853856)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves19" type="Sprite3D" parent="Leaves"]
+[node name="Leaves19" type="Sprite3D" parent="Leaves" unique_id=917058519]
 transform = Transform3D(0.094770156, 0, -0.03191579, 0, 0.1, 0, 0.03191579, 0, 0.094770156, -1.7782216, 2.856407, 0.4075216)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves18" type="Sprite3D" parent="Leaves"]
+[node name="Leaves18" type="Sprite3D" parent="Leaves" unique_id=232496032]
 transform = Transform3D(0.11372419, 0, -0.038298946, 0, 0.12, 0, 0.038298946, 0, 0.11372419, 0.32094303, 3.7022765, -1.0139962)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves40" type="Sprite3D" parent="Leaves"]
+[node name="Leaves40" type="Sprite3D" parent="Leaves" unique_id=428929653]
 transform = Transform3D(0.11372419, 0, -0.038298946, 0, 0.12, 0, 0.038298946, 0, 0.11372419, -0.10758656, 5.57236, -0.55829275)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves43" type="Sprite3D" parent="Leaves"]
+[node name="Leaves43" type="Sprite3D" parent="Leaves" unique_id=1354050276]
 transform = Transform3D(0.11372419, 0, -0.038298946, 0, 0.12, 0, 0.038298946, 0, 0.11372419, 0.556917, 5.268727, -0.32299018)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves41" type="Sprite3D" parent="Leaves"]
+[node name="Leaves41" type="Sprite3D" parent="Leaves" unique_id=562827465]
 transform = Transform3D(0.11372419, 0, -0.038298946, 0, 0.12, 0, 0.038298946, 0, 0.11372419, 0.21089011, 7.0706716, -0.010302484)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves20" type="Sprite3D" parent="Leaves"]
+[node name="Leaves20" type="Sprite3D" parent="Leaves" unique_id=1355295522]
 transform = Transform3D(0.13741672, 0, -0.04627789, 0, 0.14499998, 0, 0.04627789, 0, 0.13741672, -0.8280598, 3.1846397, 0.12581825)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves23" type="Sprite3D" parent="Leaves"]
+[node name="Leaves23" type="Sprite3D" parent="Leaves" unique_id=1418516592]
 transform = Transform3D(0.1184627, 0, -0.039894737, 0, 0.125, 0, 0.039894737, 0, 0.1184627, -0.7039162, 4.3493733, -0.32526883)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves7" type="Sprite3D" parent="Leaves"]
+[node name="Leaves7" type="Sprite3D" parent="Leaves" unique_id=1834228440]
 transform = Transform3D(0.06419852, 0, 0.07667171, 0, 0.1, 0, -0.07667171, 0, 0.06419852, -1.8998646, 1.7271566, -1.0903023)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves30" type="Sprite3D" parent="Leaves"]
+[node name="Leaves30" type="Sprite3D" parent="Leaves" unique_id=827077403]
 transform = Transform3D(0.06419852, 0, 0.07667171, 0, 0.1, 0, -0.07667171, 0, 0.06419852, -0.32807338, 5.2585597, -1.3788011)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves31" type="Sprite3D" parent="Leaves"]
+[node name="Leaves31" type="Sprite3D" parent="Leaves" unique_id=1383166773]
 transform = Transform3D(0.06419852, 0, 0.07667171, 0, 0.1, 0, -0.07667171, 0, 0.06419852, 1.2833234, 4.9673977, -0.5520238)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves32" type="Sprite3D" parent="Leaves"]
+[node name="Leaves32" type="Sprite3D" parent="Leaves" unique_id=712886859]
 transform = Transform3D(0.06419852, 0, 0.07667171, 0, 0.1, 0, -0.07667171, 0, 0.06419852, 0.98552275, 5.6865325, 0.5189732)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves33" type="Sprite3D" parent="Leaves"]
+[node name="Leaves33" type="Sprite3D" parent="Leaves" unique_id=279859129]
 transform = Transform3D(0.06419852, 0, 0.07667171, 0, 0.1, 0, -0.07667171, 0, 0.06419852, 1.0476929, 6.802522, 0.03306681)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves8" type="Sprite3D" parent="Leaves"]
+[node name="Leaves8" type="Sprite3D" parent="Leaves" unique_id=764446610]
 transform = Transform3D(0.09308783, 0, 0.111173965, 0, 0.14499998, 0, -0.111173965, 0, 0.09308783, -1.1947579, 1.9608831, -0.60544217)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves9" type="Sprite3D" parent="Leaves"]
+[node name="Leaves9" type="Sprite3D" parent="Leaves" unique_id=624915777]
 transform = Transform3D(0.09308783, 0, 0.111173965, 0, 0.14499998, 0, -0.111173965, 0, 0.09308783, -0.4787869, 2.1223292, -0.43316287)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves14" type="Sprite3D" parent="Leaves"]
+[node name="Leaves14" type="Sprite3D" parent="Leaves" unique_id=2018760885]
 transform = Transform3D(0.09308783, 0, 0.111173965, 0, 0.14499998, 0, -0.111173965, 0, 0.09308783, 0.24505761, 2.939169, 0.6366177)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves25" type="Sprite3D" parent="Leaves"]
+[node name="Leaves25" type="Sprite3D" parent="Leaves" unique_id=1427562297]
 transform = Transform3D(0.09308783, 0, 0.111173965, 0, 0.14499998, 0, -0.111173965, 0, 0.09308783, 0.30315647, 4.5197935, 0.5188821)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves10" type="Sprite3D" parent="Leaves"]
+[node name="Leaves10" type="Sprite3D" parent="Leaves" unique_id=1159147147]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -0.67565876, 1.7751639, 1.949944)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves13" type="Sprite3D" parent="Leaves"]
+[node name="Leaves13" type="Sprite3D" parent="Leaves" unique_id=695906586]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, 0.6167795, 2.6030076, 1.641336)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves22" type="Sprite3D" parent="Leaves"]
+[node name="Leaves22" type="Sprite3D" parent="Leaves" unique_id=1674573751]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, 0.58115524, 4.2402496, 1.1361146)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves24" type="Sprite3D" parent="Leaves"]
+[node name="Leaves24" type="Sprite3D" parent="Leaves" unique_id=1394998769]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -1.3947536, 4.060189, -0.56490445)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves34" type="Sprite3D" parent="Leaves"]
+[node name="Leaves34" type="Sprite3D" parent="Leaves" unique_id=472559370]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -1.0541677, 4.9029346, 0.55978286)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves35" type="Sprite3D" parent="Leaves"]
+[node name="Leaves35" type="Sprite3D" parent="Leaves" unique_id=1623827254]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -0.47990358, 7.1300426, -0.09541464)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves39" type="Sprite3D" parent="Leaves"]
+[node name="Leaves39" type="Sprite3D" parent="Leaves" unique_id=2022430714]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -1.0593799, 6.2295194, -0.22383825)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves38" type="Sprite3D" parent="Leaves"]
+[node name="Leaves38" type="Sprite3D" parent="Leaves" unique_id=941977439]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -0.48151648, 7.456691, 0.14212862)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves36" type="Sprite3D" parent="Leaves"]
+[node name="Leaves36" type="Sprite3D" parent="Leaves" unique_id=792105993]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -0.23444188, 6.218763, 0.7502549)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves37" type="Sprite3D" parent="Leaves"]
+[node name="Leaves37" type="Sprite3D" parent="Leaves" unique_id=1042488100]
 transform = Transform3D(-0.083659224, 0, 0.054782618, 0, 0.1, 0, -0.054782618, 0, -0.083659224, -0.33311242, 6.4384155, -1.1810982)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves11" type="Sprite3D" parent="Leaves"]
+[node name="Leaves11" type="Sprite3D" parent="Leaves" unique_id=1577650544]
 transform = Transform3D(-0.12130585, 0, 0.07943478, 0, 0.14499998, 0, -0.07943478, 0, -0.12130585, -0.35883003, 2.0932662, 1.1811612)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="Leaves12" type="Sprite3D" parent="Leaves"]
+[node name="Leaves12" type="Sprite3D" parent="Leaves" unique_id=640029776]
 transform = Transform3D(-0.12130585, 0, 0.07943478, 0, 0.14499998, 0, -0.07943478, 0, -0.12130585, -0.27154097, 2.2547123, 0.44994622)
 cast_shadow = 0
 billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_ilm8p")
 
-[node name="coniferA" type="Node3D" parent="."]
+[node name="coniferA" type="Node3D" parent="." unique_id=1070513013]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 
-[node name=" TRUNK" type="MeshInstance3D" parent="coniferA"]
+[node name=" TRUNK" type="MeshInstance3D" parent="coniferA" unique_id=296232480]
 mesh = SubResource("ArrayMesh_uxoew")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube" type="MeshInstance3D" parent="coniferA" unique_id=2100506852]
 mesh = SubResource("ArrayMesh_a4nsp")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_001" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_001" type="MeshInstance3D" parent="coniferA" unique_id=1157841764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.58631563, 0)
 mesh = SubResource("ArrayMesh_anc88")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_002" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_002" type="MeshInstance3D" parent="coniferA" unique_id=1675548882]
 mesh = SubResource("ArrayMesh_k0q7g")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_003" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_003" type="MeshInstance3D" parent="coniferA" unique_id=1072321851]
 mesh = SubResource("ArrayMesh_mi7fh")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_004" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_004" type="MeshInstance3D" parent="coniferA" unique_id=1248503565]
 transform = Transform3D(0.9676343, 0, 0.25235647, 0, 1, 0, -0.25235647, 0, 0.9676343, 0, -0.8167627, 0)
 mesh = SubResource("ArrayMesh_emmbg")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_005" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_005" type="MeshInstance3D" parent="coniferA" unique_id=745719279]
 transform = Transform3D(0.9386737, 0, 0.34480676, 0, 1, 0, -0.34480676, 0, 0.9386737, 0, 0, 0)
 mesh = SubResource("ArrayMesh_f4xpn")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_022" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_022" type="MeshInstance3D" parent="coniferA" unique_id=1738877014]
 transform = Transform3D(0.8394966, 0, -0.54336494, 0, 1, 0, 0.54336494, 0, 0.8394966, 0, -0.4607091, 0)
 mesh = SubResource("ArrayMesh_f4xpn")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_006" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_006" type="MeshInstance3D" parent="coniferA" unique_id=395678795]
 transform = Transform3D(0.24005862, 0, 0.9707584, 0, 1, 0, -0.9707584, 0, 0.24005862, 0, -0.40197968, 0)
 mesh = SubResource("ArrayMesh_ylx3p")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_007" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_007" type="MeshInstance3D" parent="coniferA" unique_id=697514809]
 transform = Transform3D(0.78693503, 0, -0.61703587, 0, 1, 0, 0.61703587, 0, 0.78693503, 0, 0.5426848, 0)
 mesh = SubResource("ArrayMesh_828np")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_008" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_008" type="MeshInstance3D" parent="coniferA" unique_id=935544353]
 mesh = SubResource("ArrayMesh_7pand")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_009" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_009" type="MeshInstance3D" parent="coniferA" unique_id=1708994163]
 transform = Transform3D(0.99695694, 0, 0.0779545, 0, 1, 0, -0.0779545, 0, 0.99695694, 0, -0.6898079, 0)
 mesh = SubResource("ArrayMesh_gdji0")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_010" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_010" type="MeshInstance3D" parent="coniferA" unique_id=1771150196]
 transform = Transform3D(0.88647836, 0, 0.46277007, 0, 1, 0, -0.46277007, 0, 0.88647836, 0, 0, 0)
 mesh = SubResource("ArrayMesh_plghk")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_011" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_011" type="MeshInstance3D" parent="coniferA" unique_id=666993724]
 transform = Transform3D(0.17818397, 0, -0.9839972, 0, 1, 0, 0.9839972, 0, 0.17818397, 0, -0.80948734, 0)
 mesh = SubResource("ArrayMesh_7pkhs")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_012" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_012" type="MeshInstance3D" parent="coniferA" unique_id=1231319922]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4050908, 0)
 mesh = SubResource("ArrayMesh_hqooi")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_013" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_013" type="MeshInstance3D" parent="coniferA" unique_id=683857019]
 transform = Transform3D(0.5252043, 0, -0.8509762, 0, 1, 0, 0.8509762, 0, 0.5252043, 0, -0.80925083, 0)
 mesh = SubResource("ArrayMesh_2n1et")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_014" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_014" type="MeshInstance3D" parent="coniferA" unique_id=1145729367]
 mesh = SubResource("ArrayMesh_beosl")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_015" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_015" type="MeshInstance3D" parent="coniferA" unique_id=426427296]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1742773, 0)
 mesh = SubResource("ArrayMesh_3dc3l")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_023" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_023" type="MeshInstance3D" parent="coniferA" unique_id=1009848254]
 transform = Transform3D(-0.99951315, 0, -0.031201512, 0, 1, 0, 0.031201512, 0, -0.99951315, 0, 0.37819195, 0)
 mesh = SubResource("ArrayMesh_3dc3l")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_016" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_016" type="MeshInstance3D" parent="coniferA" unique_id=856114843]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.34133577, 0)
 mesh = SubResource("ArrayMesh_3lra4")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_017" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_017" type="MeshInstance3D" parent="coniferA" unique_id=276410350]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5540652, 0)
 mesh = SubResource("ArrayMesh_y48s6")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_018" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_018" type="MeshInstance3D" parent="coniferA" unique_id=803514796]
 mesh = SubResource("ArrayMesh_tabc0")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_019" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_019" type="MeshInstance3D" parent="coniferA" unique_id=1663460998]
 mesh = SubResource("ArrayMesh_ed4jr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_020" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_020" type="MeshInstance3D" parent="coniferA" unique_id=1128634124]
 transform = Transform3D(-0.37379727, 0, 0.92751044, 0, 1, 0, -0.92751044, 0, -0.37379727, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ni56r")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_021" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_021" type="MeshInstance3D" parent="coniferA" unique_id=1097940104]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.24625492, 0)
 mesh = SubResource("ArrayMesh_yo4pm")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="Cube_024" type="MeshInstance3D" parent="coniferA"]
+[node name="Cube_024" type="MeshInstance3D" parent="coniferA" unique_id=2052675245]
 transform = Transform3D(-0.7351394, 0, 0.67791593, 0, 1, 0, -0.67791593, 0, -0.7351394, 0, -0.24625492, 0)
 mesh = SubResource("ArrayMesh_yo4pm")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_flwxr")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=748342559]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2069884603]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_fr6v4")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=1827789013]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_ky4uv")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" unique_id=559412367]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, -0.58631563, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_wrxy7")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=778054751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_xbw16")
 
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D" unique_id=1133435702]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_q01p4")
 
-[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D" unique_id=433179052]
 transform = Transform3D(0.9676343, 0, 0.25235647, 0, 1, 0, -0.25235647, 0, 0.9676343, 0.014046669, -0.8167627, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_bx8qf")
 
-[node name="CollisionShape3D7" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="StaticBody3D" unique_id=1869493478]
 transform = Transform3D(0.9386737, 0, 0.34480676, 0, 1, 0, -0.34480676, 0, 0.9386737, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_e3ao6")
 
-[node name="CollisionShape3D8" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="StaticBody3D" unique_id=1613160298]
 transform = Transform3D(0.8394966, 0, -0.54336494, 0, 1, 0, 0.54336494, 0, 0.8394966, 0.014046669, -0.4607091, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_8igvg")
 
-[node name="CollisionShape3D9" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="StaticBody3D" unique_id=928887347]
 transform = Transform3D(0.24005862, 0, 0.9707584, 0, 1, 0, -0.9707584, 0, 0.24005862, 0.014046669, -0.40197968, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_23dlj")
 
-[node name="CollisionShape3D10" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="StaticBody3D" unique_id=962323143]
 transform = Transform3D(0.78693503, 0, -0.61703587, 0, 1, 0, 0.61703587, 0, 0.78693503, 0.014046669, 0.5426848, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_xb74o")
 
-[node name="CollisionShape3D11" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="StaticBody3D" unique_id=1579822120]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_3gx17")
 
-[node name="CollisionShape3D12" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="StaticBody3D" unique_id=1721789643]
 transform = Transform3D(0.99695694, 0, 0.0779545, 0, 1, 0, -0.0779545, 0, 0.99695694, 0.014046669, -0.6898079, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_584k7")
 
-[node name="CollisionShape3D13" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="StaticBody3D" unique_id=524374264]
 transform = Transform3D(0.88647836, 0, 0.46277007, 0, 1, 0, -0.46277007, 0, 0.88647836, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_dpfct")
 
-[node name="CollisionShape3D14" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="StaticBody3D" unique_id=336829184]
 transform = Transform3D(0.17818397, 0, -0.9839972, 0, 1, 0, 0.9839972, 0, 0.17818397, 0.014046669, -0.80948734, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_jekpj")
 
-[node name="CollisionShape3D15" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="StaticBody3D" unique_id=1115475256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0.4050908, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_46hdt")
 
-[node name="CollisionShape3D16" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="StaticBody3D" unique_id=792113508]
 transform = Transform3D(0.5252043, 0, -0.8509762, 0, 1, 0, 0.8509762, 0, 0.5252043, 0.014046669, -0.80925083, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_qp0xy")
 
-[node name="CollisionShape3D17" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="StaticBody3D" unique_id=1348650366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_mm1id")
 
-[node name="CollisionShape3D18" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="StaticBody3D" unique_id=558191806]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, -0.1742773, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_ayjtq")
 
-[node name="CollisionShape3D19" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="StaticBody3D" unique_id=272419884]
 transform = Transform3D(-0.99951315, 0, -0.031201512, 0, 1, 0, 0.031201512, 0, -0.99951315, 0.014046669, 0.37819195, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_kt1ge")
 
-[node name="CollisionShape3D20" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="StaticBody3D" unique_id=1246249130]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, -0.34133577, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_la3qt")
 
-[node name="CollisionShape3D21" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D21" type="CollisionShape3D" parent="StaticBody3D" unique_id=2017106915]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, -0.5540652, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_xe0mb")
 
-[node name="CollisionShape3D22" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="StaticBody3D" unique_id=1330969202]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_wylor")
 
-[node name="CollisionShape3D23" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="StaticBody3D" unique_id=1218564602]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_ifb5e")
 
-[node name="CollisionShape3D24" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="StaticBody3D" unique_id=1837591655]
 transform = Transform3D(-0.37379727, 0, 0.92751044, 0, 1, 0, -0.92751044, 0, -0.37379727, 0.014046669, 0, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_4hnag")
 
-[node name="CollisionShape3D25" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="StaticBody3D" unique_id=1376612630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014046669, -0.24625492, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_qreiw")
 
-[node name="CollisionShape3D26" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="StaticBody3D" unique_id=21856269]
 transform = Transform3D(-0.7351394, 0, 0.67791593, 0, 1, 0, -0.67791593, 0, -0.7351394, 0.014046669, -0.24625492, -0.071428)
 shape = SubResource("ConcavePolygonShape3D_em1lr")
 
-[node name="PerchPointPaths" type="Node3D" parent="."]
+[node name="PerchPointPaths" type="Node3D" parent="." unique_id=650778305]
 script = ExtResource("5_s60cb")
 _perchPointType = 1116200663
 
-[node name="Path3D" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D" type="Path3D" parent="PerchPointPaths" unique_id=908630774]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26756877, 2.3402863, -0.21089175)
 curve = SubResource("Curve3D_q01p4")
 
-[node name="Path3D2" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D2" type="Path3D" parent="PerchPointPaths" unique_id=1662521376]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027460515, 5.7197065, -0.26047882)
 curve = SubResource("Curve3D_bx8qf")
 
-[node name="Path3D4" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D4" type="Path3D" parent="PerchPointPaths" unique_id=1392248048]
 transform = Transform3D(-0.99431753, 0, -0.10645494, 0, 1, 0, 0.10645494, 0, -0.99431753, 0.057719365, 4.782541, -0.13533959)
 curve = SubResource("Curve3D_bx8qf")
 
-[node name="Path3D3" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D3" type="Path3D" parent="PerchPointPaths" unique_id=356045052]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0692894, 7.8539824, -0.022343367)
 curve = SubResource("Curve3D_e3ao6")
 
-[node name="TrunkHangout" type="Area3D" parent="."]
+[node name="TrunkHangout" type="Area3D" parent="." unique_id=1026453049]
 script = ExtResource("4_ilm8p")
 _perchPointType = 2512811099
 
-[node name="Collider" type="CollisionShape3D" parent="TrunkHangout"]
+[node name="Collider" type="CollisionShape3D" parent="TrunkHangout" unique_id=1034544973]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022167712, 4.1259184, -0.07354966)
 shape = SubResource("CylinderShape3D_oc3xk")
 debug_color = Color(0.7411765, 0.45882353, 0.24705882, 0.9137255)
 
-[node name="TrunkHangout2" type="Area3D" parent="."]
+[node name="TrunkHangout2" type="Area3D" parent="." unique_id=1782143770]
 script = ExtResource("4_ilm8p")
 _perchPointType = 2512811099
 
-[node name="Collider" type="CollisionShape3D" parent="TrunkHangout2"]
+[node name="Collider" type="CollisionShape3D" parent="TrunkHangout2" unique_id=56070476]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022167712, 4.897483, -0.07354966)
 shape = SubResource("CylinderShape3D_ilm8p")
 debug_color = Color(0.7411765, 0.45882353, 0.24705882, 0.9137255)
 
-[node name="TrunkHangout3" type="Area3D" parent="."]
+[node name="TrunkHangout3" type="Area3D" parent="." unique_id=478604478]
 script = ExtResource("4_ilm8p")
 _perchPointType = 2512811099
 
-[node name="Collider" type="CollisionShape3D" parent="TrunkHangout3"]
+[node name="Collider" type="CollisionShape3D" parent="TrunkHangout3" unique_id=995731972]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022167712, 6.2147617, -0.07354966)
 shape = SubResource("CylinderShape3D_h0ti7")
 debug_color = Color(0.7411765, 0.45882353, 0.24705882, 0.9137255)
 
-[node name="TreeRustleSoundHowl" parent="." instance=ExtResource("5_oc3xk")]
+[node name="TreeRustleSoundHowl" parent="." unique_id=1212926998 instance=ExtResource("5_oc3xk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.198313, 0)
 
-[node name="BirdsOfPrayGroundHangout" parent="." instance=ExtResource("7_0gt3e")]
+[node name="BirdsOfPrayGroundHangout" parent="." unique_id=1427200850 instance=ExtResource("7_0gt3e")]
 transform = Transform3D(0.037894417, 0, 0, 0, 0.01, 0, 0, 0, 0.04131011, 0.017629743, 8.301622, -0.072032556)
 
-[node name="BirdsOfPrayGroundHangout2" parent="." instance=ExtResource("7_0gt3e")]
+[node name="BirdsOfPrayGroundHangout2" parent="." unique_id=1551869341 instance=ExtResource("7_0gt3e")]
 transform = Transform3D(-0.39136574, 0.003139241, 0.005297272, 0.13047469, 0.0094926655, -0.00095063547, -0.053645276, 0.00018568634, -0.04095803, 0.7621614, 6.9360495, 0.022992685)

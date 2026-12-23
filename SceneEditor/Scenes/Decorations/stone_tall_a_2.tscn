@@ -7,7 +7,7 @@ data = PackedVector3Array(0.2145, 0.3229, 0.0508, 0.219, 0.15079999, 0.0435, 0.3
 
 [node name="stone_tallA2" unique_id=719800657 instance=ExtResource("1_x3epa")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="stone_tallA" index="0" unique_id=339451764]
+[node name="StaticBody3D" type="StaticBody3D" parent="stone_tallA" parent_id_path=PackedInt32Array(1779263044) index="0" unique_id=339451764]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="stone_tallA/StaticBody3D" index="0" unique_id=1012323442]

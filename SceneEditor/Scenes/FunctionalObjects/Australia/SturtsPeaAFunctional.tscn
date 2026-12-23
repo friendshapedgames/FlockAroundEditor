@@ -54,14 +54,13 @@ albedo_texture = ExtResource("3_r6n5q")
 [node name="SturtsDesertPea" parent="." unique_id=905856396 instance=ExtResource("1_lnjyl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.024598598, 0, 0.07991701)
 
-[node name="Cube" parent="SturtsDesertPea" index="0" unique_id=1893923083]
+[node name="Cube" parent="SturtsDesertPea" index="0" unique_id=749770950]
 mesh = SubResource("ArrayMesh_ywg5q")
 
 [node name="Cube2" type="MeshInstance3D" parent="SturtsDesertPea" unique_id=1622984874]
 transform = Transform3D(0.805, 0, 0, 0, 0.805, 0, 0, 0, 0.805, 0, 0.58130616, 0)
 sorting_offset = 0.1
 mesh = SubResource("ArrayMesh_ywg5q")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ywg5q")
 
 [editable path="SturtsDesertPea"]

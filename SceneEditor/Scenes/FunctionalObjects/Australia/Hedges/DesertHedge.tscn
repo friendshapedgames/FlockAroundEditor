@@ -109,7 +109,6 @@ transform = Transform3D(1.195, 0, 0, 0, 1.195, 0, 0, 0, 1.195, 0.110536575, 0, 0
 
 [node name="Cube" type="MeshInstance3D" parent="simplebush2" unique_id=46037161]
 mesh = SubResource("ArrayMesh_oxd4l")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_twh2f")
 
 [node name="simplebushC" type="Node3D" parent="." unique_id=593791668]
@@ -117,7 +116,6 @@ transform = Transform3D(0.805, 0, 0, 0, 0.61, 0, 0, 0, 1.17, 0.13222742, 0, 0.17
 
 [node name="Cube" type="MeshInstance3D" parent="simplebushC" unique_id=858515122]
 mesh = SubResource("ArrayMesh_ybder")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_xqmu8")
 
 [node name="BushHangout" parent="." unique_id=1516534444 instance=ExtResource("6_elql4")]

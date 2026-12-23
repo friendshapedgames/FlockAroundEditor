@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://c1iofaet4ihgw"]
+[gd_scene format=3 uid="uid://c1iofaet4ihgw"]
 
 [ext_resource type="PackedScene" uid="uid://bovct1i0ksp65" path="res://Art/Decorations/caveA.glb" id="1_8ayog"]
 [ext_resource type="Texture2D" uid="uid://cbroqv4r61xki" path="res://Art/Decorations/Monuments/DrawingA.png" id="2_nmci0"]
@@ -13,46 +13,46 @@ data = PackedVector3Array(-6.6175, 0.8443, -2.0541, -5.9688997, 1.112, 0.9905, -
 [sub_resource type="BoxShape3D" id="BoxShape3D_nmci0"]
 size = Vector3(0.82141113, 3.2338867, 5.269905)
 
-[node name="MarshCaveWithPaintingsFunctional" type="Node3D"]
+[node name="MarshCaveWithPaintingsFunctional" type="Node3D" unique_id=68358571]
 transform = Transform3D(0.6636984, 0, -0.68667996, 0, 0.955, 0, 0.68667996, 0, 0.6636984, 0, 0, 0)
 
-[node name="caveA" parent="." instance=ExtResource("1_8ayog")]
+[node name="caveA" parent="." unique_id=454119858 instance=ExtResource("1_8ayog")]
 transform = Transform3D(0.9999999, 0, 2.9802322e-08, 0, 0.9999999, 0, -2.9802322e-08, 0, 0.9999999, 0, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1531173345]
 transform = Transform3D(0.9999998, 0, 2.9802322e-08, 0, 0.99999976, 0, -2.9802322e-08, 0, 0.9999998, 0, 2.2244895, 0)
 collision_layer = 3
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1368546403]
 shape = SubResource("ConcavePolygonShape3D_hyua4")
 
-[node name="PointOfInterest" type="StaticBody3D" parent="."]
+[node name="PointOfInterest" type="StaticBody3D" parent="." unique_id=183894512]
 transform = Transform3D(0.99999917, 0, 5.9604645e-08, 0, 0.99999905, 0, -5.9604645e-08, 0, 0.99999917, -2.459011, 1.1367565, -1.1267834)
 collision_layer = 4
 script = ExtResource("2_qypi7")
 _config = 918677537
 
-[node name="DrawingA" type="Sprite3D" parent="PointOfInterest"]
+[node name="DrawingA" type="Sprite3D" parent="PointOfInterest" unique_id=1386846349]
 transform = Transform3D(0.2377682, 0.11095781, 0.65435493, -2.626332e-09, 0.6950785, -0.11786322, -0.6636957, 0.039750494, 0.23442186, -0.55046844, 0.8176458, 0.54411125)
 modulate = Color(0.23923823, 0.3163233, 0.34669325, 1)
 texture = ExtResource("2_nmci0")
 
-[node name="DrawingB" type="Sprite3D" parent="PointOfInterest"]
+[node name="DrawingB" type="Sprite3D" parent="PointOfInterest" unique_id=1417004556]
 transform = Transform3D(0.23776807, -0.28709725, 0.5983871, -1.490117e-08, 0.6356274, 0.3049646, -0.6636957, -0.102852225, 0.2143714, -0.15609741, -0.3701579, -0.7728691)
 modulate = Color(0.23923823, 0.3163233, 0.34669325, 1)
 texture = ExtResource("3_qypi7")
 
-[node name="DrawingC" type="Sprite3D" parent="PointOfInterest"]
+[node name="DrawingC" type="Sprite3D" parent="PointOfInterest" unique_id=1990035766]
 transform = Transform3D(0.23776813, 0.110957794, 0.6543548, -2.6263316e-09, 0.6950784, -0.117863186, -0.6636956, 0.03975048, 0.2344218, 0.0025291443, 1.265514, -0.77430916)
 modulate = Color(0.23923823, 0.3163233, 0.34669325, 1)
 texture = ExtResource("4_n276t")
 
-[node name="DrawingD" type="Sprite3D" parent="PointOfInterest"]
+[node name="DrawingD" type="Sprite3D" parent="PointOfInterest" unique_id=493933627]
 transform = Transform3D(-0.33548313, -0.098495856, 0.61218905, 0.07216305, 0.6851171, 0.14977516, -0.6158484, 0.13393532, -0.3159395, -0.4404869, -0.5644207, 2.309826)
 modulate = Color(0.23923823, 0.3163233, 0.34669325, 1)
 texture = ExtResource("5_d25ed")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PointOfInterest"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PointOfInterest" unique_id=134801031]
 transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, 1, -0.21902537, 0.03125, 0.14376777)
 shape = SubResource("BoxShape3D_nmci0")
 debug_color = Color(0.96, 0, 0.5279997, 0.8117647)

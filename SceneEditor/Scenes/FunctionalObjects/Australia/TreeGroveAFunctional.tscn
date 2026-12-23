@@ -206,21 +206,20 @@ texture = ExtResource("4_qhjqa")
 
 [node name="TreeEucalyptusTrunkB" parent="." unique_id=1637720479 instance=ExtResource("6_es727")]
 
-[node name="Cube" parent="TreeEucalyptusTrunkB" index="0" unique_id=467417578]
+[node name="Cube" parent="TreeEucalyptusTrunkB" index="0" unique_id=121986701]
 transform = Transform3D(1, 0, 0, 0, 1.195, 0, 0, 0, 1, 0, 0, 0)
 surface_material_override/0 = ExtResource("7_bt8ul")
 
 [node name="TreeEucalyptusTrunkC" parent="." unique_id=2055540308 instance=ExtResource("8_wandj")]
 transform = Transform3D(1, 0, 0, 0, 1.5, 0, 0, 0, 1, 5.9609165, 0, 4.798427)
 
-[node name="Cube_001" parent="TreeEucalyptusTrunkC" index="0" unique_id=1136125440]
+[node name="Cube_001" parent="TreeEucalyptusTrunkC" index="0" unique_id=1271200295]
 transform = Transform3D(1, 0, 0, 0, 0.795, 0, 0, 0, 1, 0, 0, 0)
 surface_material_override/0 = ExtResource("7_bt8ul")
 
 [node name="Cube_002" type="MeshInstance3D" parent="TreeEucalyptusTrunkC" unique_id=424765655]
 transform = Transform3D(-0.00010910382, 0, -0.625, 0, 0.625, 0, 0.625, 0, -0.00010910382, -6.244707, 0, -0.8193798)
 mesh = SubResource("ArrayMesh_2oeqh")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("7_bt8ul")
 
 [editable path="TreeEucalyptusTrunkB"]

@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ctytfat1q8r3g"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ctytfat1q8r3g"]
 
 [ext_resource type="Texture2D" uid="uid://ir2jgoc3iklx" path="res://Art/Textures/CanopyLeaves.png" id="1_o8kf2"]
 

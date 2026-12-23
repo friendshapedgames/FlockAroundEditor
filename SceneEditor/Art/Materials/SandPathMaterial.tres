@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bj1f8dm8ywqjg"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bj1f8dm8ywqjg"]
 
 [ext_resource type="Texture2D" uid="uid://3ouf6kp40hut" path="res://Art/Textures/terraintexture-03.png" id="1_a2c2p"]
 

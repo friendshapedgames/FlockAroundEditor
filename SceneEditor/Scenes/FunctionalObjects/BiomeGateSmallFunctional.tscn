@@ -16,13 +16,13 @@ script = ExtResource("1_ecpr5")
 
 [node name="Mesh" parent="." unique_id=1814566361 instance=ExtResource("2_wv2sj")]
 
-[node name="middle" parent="Mesh" index="0"]
+[node name="middle" parent="Mesh" index="0" unique_id=817902911]
 layers = 2
 
-[node name="right" parent="Mesh" index="1"]
+[node name="right" parent="Mesh" index="1" unique_id=833639429]
 visible = false
 
-[node name="left" parent="Mesh" index="2"]
+[node name="left" parent="Mesh" index="2" unique_id=859115024]
 visible = false
 
 [node name="InteractDistanceVolume" type="Area3D" parent="." unique_id=35245783]
@@ -42,10 +42,10 @@ shape = SubResource("BoxShape3D_6n4eh")
 [node name="StarLock" parent="." unique_id=2052856578 instance=ExtResource("4_ja7ox")]
 transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, 1.5649978, 0.16191089)
 
-[node name="Cylinder" parent="StarLock" index="0"]
+[node name="Cylinder" parent="StarLock" index="0" unique_id=1703250191]
 layers = 2
 
-[node name="Lock" parent="StarLock" index="1"]
+[node name="Lock" parent="StarLock" index="1" unique_id=1182471859]
 layers = 2
 
 [editable path="Mesh"]

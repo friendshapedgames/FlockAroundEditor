@@ -15,7 +15,7 @@ script = ExtResource("1_b7ga7")
 [node name="shirt" parent="." unique_id=1798183947 instance=ExtResource("1_1ix8f")]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 1.1729341e-08, 0, -1.1729341e-08, 1.01, 0, -1.1920929e-07, 1.7763568e-15)
 
-[node name="Cylinder_001" parent="shirt" index="0" unique_id=1486940172]
+[node name="Cylinder_001" parent="shirt" index="0" unique_id=327590482]
 surface_material_override/0 = SubResource("StandardMaterial3D_vdaib")
 
 [node name="PinRoot" parent="." unique_id=130069639 instance=ExtResource("3_nd7x8")]

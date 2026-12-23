@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://laxoseofu132"]
+[gd_scene format=3 uid="uid://laxoseofu132"]
 
 [ext_resource type="Shader" uid="uid://ceb54ymx0n8di" path="res://Shaders/wind_trail.gdshader" id="1_rxcvp"]
 
@@ -26,7 +26,7 @@ shader_parameter/twist_frequency = 1.0
 shader_parameter/loop_radius = 0.1
 shader_parameter/loop_count = 0.5
 
-[node name="WindTrail" type="MeshInstance3D"]
+[node name="WindTrail" type="MeshInstance3D" unique_id=970852945]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
 custom_aabb = AABB(0, 0, 0, 0, 20, 0)
 instance_shader_parameters/extra_offset_time = 5.0

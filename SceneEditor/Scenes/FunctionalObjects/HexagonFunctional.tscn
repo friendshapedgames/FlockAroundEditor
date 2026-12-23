@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://baens5sw17db6"]
+[gd_scene format=3 uid="uid://baens5sw17db6"]
 
 [ext_resource type="PackedScene" uid="uid://cnlh7jc760dpn" path="res://Art/KennyNature/statue_ring.glb" id="1_vigt6"]
 [ext_resource type="PhysicsMaterial" uid="uid://q7f4d8skdspy" path="res://StonePhysicsMaterial.tres" id="2_ebg0r"]
@@ -10,26 +10,26 @@ data = PackedVector3Array(0.29999998, 0.2768, 0.0866, 0.167, 0.19999999, 0.0866,
 [sub_resource type="BoxShape3D" id="BoxShape3D_qhsdc"]
 size = Vector3(0.6522827, 0.77819824, 0.36816406)
 
-[node name="Hexagon" type="Node3D"]
+[node name="Hexagon" type="Node3D" unique_id=1504345550]
 transform = Transform3D(1.654752, 0, -1.8739785, 0, 2.5, 0, 1.8739785, 0, 1.654752, 0, 0, 0)
 
-[node name="HexagonMesh" parent="." instance=ExtResource("1_vigt6")]
+[node name="HexagonMesh" parent="." unique_id=1543535235 instance=ExtResource("1_vigt6")]
 transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
 
-[node name="BlockPlayerAndLoS" type="StaticBody3D" parent="."]
+[node name="BlockPlayerAndLoS" type="StaticBody3D" parent="." unique_id=235923602]
 transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
 collision_layer = 3
 physics_material_override = ExtResource("2_ebg0r")
 
-[node name="Collider" type="CollisionShape3D" parent="BlockPlayerAndLoS"]
+[node name="Collider" type="CollisionShape3D" parent="BlockPlayerAndLoS" unique_id=402522352]
 transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, -0.0449435, 0)
 shape = SubResource("ConcavePolygonShape3D_po4qp")
 
-[node name="PointOfInterest" type="StaticBody3D" parent="."]
+[node name="PointOfInterest" type="StaticBody3D" parent="." unique_id=468966418]
 collision_layer = 4
 script = ExtResource("3_ebg0r")
 _config = 3144847050
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PointOfInterest"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PointOfInterest" unique_id=1147069925]
 transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0.00381279, 0.350647, -0.0014572144)
 shape = SubResource("BoxShape3D_qhsdc")

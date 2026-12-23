@@ -71,7 +71,6 @@ data = PackedVector3Array(-1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1,
 transform = Transform3D(0.17232364, 0, 0, 0, 0.17232364, 0, 0, 0, 0.17232364, 0.038207054, 0.18133658, -0.010228157)
 layers = 2
 mesh = SubResource("ArrayMesh_sglww")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("1_c0ff7")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=872851165]

@@ -9,7 +9,7 @@ data = PackedVector3Array(-1, -0.051, -1, -1, -1, 1, -1, -1, -1, -1, -0.051, -1,
 
 [node name="MapStructure" parent="." unique_id=25211019 instance=ExtResource("1_g336s")]
 
-[node name="collider mesh" parent="MapStructure" index="0" unique_id=1469139401]
+[node name="collider mesh" parent="MapStructure" index="0" unique_id=457192109]
 visible = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="MapStructure/collider mesh" index="0" unique_id=1028034265]

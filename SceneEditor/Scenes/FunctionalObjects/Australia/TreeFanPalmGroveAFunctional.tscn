@@ -133,14 +133,14 @@ texture = ExtResource("5_mvof7")
 
 [node name="TreeEucalyptusTrunkB" parent="." unique_id=1637720479 instance=ExtResource("4_1mksi")]
 
-[node name="Cube" parent="TreeEucalyptusTrunkB" index="0" unique_id=1747366540]
+[node name="Cube" parent="TreeEucalyptusTrunkB" index="0" unique_id=121986701]
 transform = Transform3D(1, 0, 0, 0, 1.275, 0, 0, 0, 1, 0, 0, 0)
 surface_material_override/0 = ExtResource("3_nemk2")
 
 [node name="TreeEucalyptusTrunkC" parent="." unique_id=2055540308 instance=ExtResource("7_mvof7")]
 transform = Transform3D(1, 0, 0, 0, 1.5, 0, 0, 0, 1, 5.9609165, 0, 4.798427)
 
-[node name="Cube_001" parent="TreeEucalyptusTrunkC" index="0" unique_id=2064504517]
+[node name="Cube_001" parent="TreeEucalyptusTrunkC" index="0" unique_id=1271200295]
 surface_material_override/0 = ExtResource("3_nemk2")
 
 [editable path="TreeEucalyptusTrunkB"]

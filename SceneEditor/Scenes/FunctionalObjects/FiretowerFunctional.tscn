@@ -82,22 +82,22 @@ shape = SubResource("ConcavePolygonShape3D_mi2t6")
 [node name="firetower" parent="." unique_id=1569240163 instance=ExtResource("1_qyf86")]
 transform = Transform3D(1.723, 0, 0, 0, 1.723, 0, 0, 0, 1.723, 0, 0, 0)
 
-[node name="collider mesh" parent="firetower" index="1" unique_id=778360944]
+[node name="collider mesh" parent="firetower" index="1" unique_id=869294733]
 visible = false
 
-[node name="Cube_009" parent="firetower" index="2" unique_id=878901269]
+[node name="Cube_009" parent="firetower" index="2" unique_id=232875868]
 surface_material_override/0 = ExtResource("2_inkap")
 
-[node name="Cube_001" parent="firetower" index="3" unique_id=1153186715]
+[node name="Cube_001" parent="firetower" index="3" unique_id=851821642]
 surface_material_override/0 = ExtResource("2_inkap")
 
-[node name="Cube_002" parent="firetower" index="4" unique_id=94877299]
+[node name="Cube_002" parent="firetower" index="4" unique_id=213059482]
 surface_material_override/0 = ExtResource("2_inkap")
 
-[node name="Cube_003" parent="firetower" index="5" unique_id=1808768358]
+[node name="Cube_003" parent="firetower" index="5" unique_id=845094801]
 surface_material_override/0 = ExtResource("2_inkap")
 
-[node name="Cube_004" parent="firetower" index="6" unique_id=123784502]
+[node name="Cube_004" parent="firetower" index="6" unique_id=2033548130]
 surface_material_override/0 = ExtResource("2_inkap")
 
 [node name="TreeRustleSoundHowl" parent="." unique_id=933566755 instance=ExtResource("3_inkap")]

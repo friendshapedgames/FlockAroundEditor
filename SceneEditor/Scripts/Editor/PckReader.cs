@@ -34,10 +34,10 @@ public class PckReader : IDisposable
 
         var formatVersion = _reader.ReadInt32();
 
-        if (formatVersion != 3)
+        if (formatVersion is not (3 or 4))
         {
             throw new Exception(
-                $"This PCK is version {formatVersion}; This reader only handles version {formatVersion}");
+                $"This PCK is version {formatVersion}; This reader only handles versions 3 and 4");
         }
 
         var major = _reader.ReadInt32();

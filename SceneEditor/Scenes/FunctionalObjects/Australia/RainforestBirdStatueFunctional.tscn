@@ -48,7 +48,7 @@ transform = Transform3D(-0.8584769, 0, -0.5128523, 0, 1, 0, 0.5128523, 0, -0.858
 
 [node name="birdstatue" parent="." unique_id=1472742607 instance=ExtResource("1_n722j")]
 
-[node name="Cube" parent="birdstatue" index="0" unique_id=1165900082]
+[node name="Cube" parent="birdstatue" index="0" unique_id=2064979600]
 mesh = SubResource("ArrayMesh_7s8t1")
 surface_material_override/0 = ExtResource("3_3qpsl")
 

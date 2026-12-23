@@ -92,7 +92,6 @@ script = ExtResource("1_xankh")
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 layers = 2
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("1_v605w")
 
 [node name="Leaves" type="Node3D" parent="." unique_id=1683351369]

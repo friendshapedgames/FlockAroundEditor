@@ -65,7 +65,6 @@ data = PackedVector3Array(0.36679998, 1.5971999, -1, 1, 1.5971999, -0.3669, 0.36
 
 [node name="Inside" type="MeshInstance3D" parent="." unique_id=2086618277]
 mesh = SubResource("ArrayMesh_xifvw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_y4tep")
 
 [node name="LineOfSightBlocker" type="StaticBody3D" parent="." unique_id=732979564]
@@ -77,7 +76,6 @@ shape = SubResource("ConcavePolygonShape3D_y4tep")
 [node name="Outside" type="MeshInstance3D" parent="." unique_id=1258299499]
 transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_xifvw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_h6x73")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1067973595]

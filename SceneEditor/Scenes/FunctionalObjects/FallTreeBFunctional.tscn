@@ -73,7 +73,6 @@ transform = Transform3D(0.094657265, 0, 0, 0, 0.11465726, 0, 0, 0, 0.094657265, 
 layers = 2
 material_override = ExtResource("1_wd72i")
 mesh = SubResource("ArrayMesh_20hii")
-skeleton = NodePath("")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="." unique_id=1151808082]
 collision_layer = 2

@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=4 uid="uid://ce1ajhkbfeysk"]
+[gd_scene format=4 uid="uid://ce1ajhkbfeysk"]
 
 [ext_resource type="Material" uid="uid://blyvr8e16reu4" path="res://Art/Materials/BarkGaryOakMaterial.tres" id="1_0ep3h"]
 [ext_resource type="Texture2D" uid="uid://icxyhg3q87a8" path="res://Art/Textures/TreeLeavesD1.png" id="1_v5o1s"]
@@ -71,15 +71,14 @@ _data = {
 }
 point_count = 3
 
-[node name="TreeAFunctional" type="Node3D"]
+[node name="TreeAFunctional" type="Node3D" unique_id=391312963]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1313134451]
 mesh = SubResource("ArrayMesh_flpdo")
-skeleton = NodePath("")
 
-[node name="Leaves" type="Node3D" parent="."]
+[node name="Leaves" type="Node3D" parent="." unique_id=1326290111]
 
-[node name="Leaves1" type="Sprite3D" parent="Leaves"]
+[node name="Leaves1" type="Sprite3D" parent="Leaves" unique_id=625151572]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -1.3289653, 2.8706021, -0.44331282)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -87,7 +86,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_v5o1s")
 
-[node name="Leaves12" type="Sprite3D" parent="Leaves"]
+[node name="Leaves12" type="Sprite3D" parent="Leaves" unique_id=946871635]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -0.20474005, 3.410515, 0.5687558)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -95,7 +94,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("1_v5o1s")
 
-[node name="Leaves2" type="Sprite3D" parent="Leaves"]
+[node name="Leaves2" type="Sprite3D" parent="Leaves" unique_id=1485863104]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.393761, 3.1660233, -1.1821201)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -103,7 +102,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves6" type="Sprite3D" parent="Leaves"]
+[node name="Leaves6" type="Sprite3D" parent="Leaves" unique_id=1788342371]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.3173482, 3.4280663, 0.0027974844)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -111,7 +110,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves11" type="Sprite3D" parent="Leaves"]
+[node name="Leaves11" type="Sprite3D" parent="Leaves" unique_id=2106889412]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0.17242193, 3.795457, -0.082991004)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -119,7 +118,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves7" type="Sprite3D" parent="Leaves"]
+[node name="Leaves7" type="Sprite3D" parent="Leaves" unique_id=675039697]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -1.8066301, 1.1188809, -1.450691)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -127,7 +126,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves8" type="Sprite3D" parent="Leaves"]
+[node name="Leaves8" type="Sprite3D" parent="Leaves" unique_id=1257197128]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.1580782, 1.1586846, -2.1128378)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -135,7 +134,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves13" type="Sprite3D" parent="Leaves"]
+[node name="Leaves13" type="Sprite3D" parent="Leaves" unique_id=1654736789]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.118747, 2.384576, -2.5616767)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -143,7 +142,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves9" type="Sprite3D" parent="Leaves"]
+[node name="Leaves9" type="Sprite3D" parent="Leaves" unique_id=250598215]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.2683783, 2.5921938, -1.9605085)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -151,7 +150,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves15" type="Sprite3D" parent="Leaves"]
+[node name="Leaves15" type="Sprite3D" parent="Leaves" unique_id=732602997]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -0.9912646, 2.5921938, -0.84936607)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -159,7 +158,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves3" type="Sprite3D" parent="Leaves"]
+[node name="Leaves3" type="Sprite3D" parent="Leaves" unique_id=641151266]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 1.393761, 3.1660233, -1.1821201)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -167,7 +166,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves17" type="Sprite3D" parent="Leaves"]
+[node name="Leaves17" type="Sprite3D" parent="Leaves" unique_id=470105283]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0.62053025, 3.2649305, -1.2412846)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -175,7 +174,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves4" type="Sprite3D" parent="Leaves"]
+[node name="Leaves4" type="Sprite3D" parent="Leaves" unique_id=387546213]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -0.32037187, 3.5849254, -0.3673923)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -183,7 +182,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves10" type="Sprite3D" parent="Leaves"]
+[node name="Leaves10" type="Sprite3D" parent="Leaves" unique_id=674248782]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0.4920501, 3.5849254, -0.70331573)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -191,7 +190,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves16" type="Sprite3D" parent="Leaves"]
+[node name="Leaves16" type="Sprite3D" parent="Leaves" unique_id=377408796]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0.24126428, 2.6421115, -1.8212984)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -199,7 +198,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves14" type="Sprite3D" parent="Leaves"]
+[node name="Leaves14" type="Sprite3D" parent="Leaves" unique_id=1798052150]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, -1.0997398, 1.5293859, -2.0163715)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -207,7 +206,7 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="Leaves5" type="Sprite3D" parent="Leaves"]
+[node name="Leaves5" type="Sprite3D" parent="Leaves" unique_id=677143160]
 transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0.19575381, 1.5326397, -2.1711574)
 cast_shadow = 0
 modulate = Color(0.22745098, 0.41960785, 0.31764707, 1)
@@ -215,31 +214,31 @@ billboard = 1
 alpha_cut = 2
 texture = ExtResource("2_gkwki")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1625105112]
 collision_layer = 3
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=342825129]
 shape = SubResource("ConcavePolygonShape3D_ys1o4")
 
-[node name="PerchPointPaths" type="Node3D" parent="."]
+[node name="PerchPointPaths" type="Node3D" parent="." unique_id=2061918069]
 script = ExtResource("7_o6bh8")
 _perchPointType = 1116200663
 
-[node name="Path3D" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D" type="Path3D" parent="PerchPointPaths" unique_id=2048597543]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2272811, 0.8394673, -0.11583066)
 curve = SubResource("Curve3D_ys1o4")
 
-[node name="Path3D2" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D2" type="Path3D" parent="PerchPointPaths" unique_id=339277781]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5223065, 1.9847572, -1.4446579)
 curve = SubResource("Curve3D_0ep3h")
 
-[node name="Path3D3" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D3" type="Path3D" parent="PerchPointPaths" unique_id=1262682247]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55965704, 2.5545666, -0.24921961)
 curve = SubResource("Curve3D_0youn")
 
-[node name="Path3D4" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D4" type="Path3D" parent="PerchPointPaths" unique_id=2094519742]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58800316, 1.9917173, 0.26125768)
 curve = SubResource("Curve3D_y6fxp")
 
-[node name="TreeRustleSoundHowl" parent="." instance=ExtResource("5_0ep3h")]
+[node name="TreeRustleSoundHowl" parent="." unique_id=168030200 instance=ExtResource("5_0ep3h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7978199, 0)

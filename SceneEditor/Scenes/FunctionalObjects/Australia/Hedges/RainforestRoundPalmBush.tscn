@@ -64,7 +64,6 @@ _spawnType = 192821257
 
 [node name="Inside" type="MeshInstance3D" parent="." unique_id=1814679155]
 mesh = SubResource("ArrayMesh_xifvw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_y4tep")
 
 [node name="LineOfSightBlocker" type="StaticBody3D" parent="." unique_id=1004347343]
@@ -76,7 +75,6 @@ shape = SubResource("ConcavePolygonShape3D_y4tep")
 [node name="Outside" type="MeshInstance3D" parent="." unique_id=1914503921]
 transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_xifvw")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("1_ro563")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=250139399]

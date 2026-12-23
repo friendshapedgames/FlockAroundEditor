@@ -7,7 +7,7 @@ data = PackedVector3Array(-0.4339, 0.016099999, 0, -0.2555, 0.74579996, -0.45409
 
 [node name="birdstatuefunctional" unique_id=1941122097 instance=ExtResource("1_ylx6o")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Cube" index="0" unique_id=2064669105]
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube" parent_id_path=PackedInt32Array(2064979600) index="0" unique_id=2064669105]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cube/StaticBody3D" index="0" unique_id=1813763068]

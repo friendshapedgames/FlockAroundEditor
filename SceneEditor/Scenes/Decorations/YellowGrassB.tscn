@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://bpu1r5gogv1yg"]
+[gd_scene format=3 uid="uid://bpu1r5gogv1yg"]
 
 [ext_resource type="Material" uid="uid://bkn6r8x2lw2ep" path="res://Art/Materials/YellowGrassB.tres" id="1_sbbt1"]
 
@@ -6,5 +6,5 @@
 material = ExtResource("1_sbbt1")
 size = Vector2(0.75, 1.5)
 
-[node name="YellowGrassB" type="MeshInstance3D"]
+[node name="YellowGrassB" type="MeshInstance3D" unique_id=2093585930]
 mesh = SubResource("QuadMesh_p0hmb")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dr8mnf6dpy45y"]
+[gd_scene format=3 uid="uid://dr8mnf6dpy45y"]
 
 [ext_resource type="Script" uid="uid://bl112wvru57kq" path="res://Scripts/Core/BiomeZone.cs" id="1_8wcbg"]
 [ext_resource type="Texture2D" uid="uid://desbsiaxyegu4" path="res://Art/Decorations/CaveMushroomA.png" id="2_8wcbg"]
@@ -18,15 +18,15 @@ uv1_world_triplanar = true
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_g6r87"]
 height = 1.0
 
-[node name="CaveBiomeZone" type="Area3D"]
+[node name="CaveBiomeZone" type="Area3D" unique_id=1989417838]
 script = ExtResource("1_8wcbg")
 _biomeResource = 1197164700
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=856176542]
 mesh = SubResource("CylinderMesh_8wcbg")
 surface_material_override/0 = SubResource("StandardMaterial3D_k8fmg")
 script = ExtResource("3_yawhu")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1118867216]
 shape = SubResource("CylinderShape3D_g6r87")
 debug_color = Color(0.42802626, 0.5090726, 0.53169227, 0.41960785)

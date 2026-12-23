@@ -136,7 +136,6 @@ texture = ExtResource("4_733dr")
 
 [node name="Cylinder" type="MeshInstance3D" parent="." unique_id=609424322]
 mesh = SubResource("ArrayMesh_k8t8c")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("1_idpoc")
 
 [node name="CollidersAndPerches" type="Node3D" parent="." unique_id=874357702]

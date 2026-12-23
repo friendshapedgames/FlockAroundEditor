@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cnkp15ew7i3al"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cnkp15ew7i3al"]
 
 [ext_resource type="Texture2D" uid="uid://rvj06he74nni" path="res://Art/Textures/marsh_ground.png" id="1_rm14a"]
 

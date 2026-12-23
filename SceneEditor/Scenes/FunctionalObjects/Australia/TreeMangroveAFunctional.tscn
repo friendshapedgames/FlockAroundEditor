@@ -89,7 +89,7 @@ texture = ExtResource("3_iusab")
 [node name="TreeMangroveA" parent="." unique_id=1312358273 instance=ExtResource("3_glufe")]
 transform = Transform3D(4.1, 0, 0, 0, 4.1, 0, 0, 0, 4.1, 0, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="TreeMangroveA/Cube_002" parent_id_path=PackedInt32Array(1312358273, 72784774) index="0" unique_id=1380671096]
+[node name="StaticBody3D" type="StaticBody3D" parent="TreeMangroveA/Cube_002" parent_id_path=PackedInt32Array(1312358273, 290104075) index="0" unique_id=1380671096]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TreeMangroveA/Cube_002/StaticBody3D" unique_id=830120220]

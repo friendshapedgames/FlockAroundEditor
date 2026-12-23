@@ -128,7 +128,6 @@ transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
 
 [node name="Cube" type="MeshInstance3D" parent="TreeMulgaTrunkA" unique_id=1657831157]
 mesh = SubResource("ArrayMesh_tjbo0")
-skeleton = NodePath("")
 
 [node name="CollidersAndPerches" type="Node3D" parent="." unique_id=2141908986]
 

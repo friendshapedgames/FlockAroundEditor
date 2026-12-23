@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://dlx4e74o7l7re"]
+[gd_scene format=3 uid="uid://dlx4e74o7l7re"]
 
 [ext_resource type="Script" uid="uid://dh42xslhttkw5" path="res://Scripts/Core/WaterSplash.cs" id="1_f0dip"]
 [ext_resource type="Texture2D" uid="uid://dorcvrvd40d73" path="res://Art/Player/EyeAWhite.png" id="1_svgrw"]
@@ -46,28 +46,25 @@ albedo_texture = ExtResource("1_svgrw")
 disable_receive_shadows = true
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_2v2ud"]
 material = SubResource("StandardMaterial3D_6du3m")
 size = Vector2(0.2, 0.2)
 
-[node name="WaterSplash" type="Node3D"]
+[node name="WaterSplash" type="Node3D" unique_id=665635729]
 script = ExtResource("1_f0dip")
 
-[node name="InSound" type="AudioStreamPlayer3D" parent="."]
+[node name="InSound" type="AudioStreamPlayer3D" parent="." unique_id=816048824]
 bus = &"SoundEffects"
 script = ExtResource("2_f0dip")
 _audioStreams = [ExtResource("3_q5sw2"), ExtResource("4_5f6do"), ExtResource("5_e3atx"), ExtResource("6_yttsa"), ExtResource("7_faqbd")]
 
-[node name="OutSound" type="AudioStreamPlayer3D" parent="."]
+[node name="OutSound" type="AudioStreamPlayer3D" parent="." unique_id=202285924]
 bus = &"SoundEffects"
 script = ExtResource("2_f0dip")
 _audioStreams = [ExtResource("8_faqbd"), ExtResource("9_02tic"), ExtResource("10_qe05d"), ExtResource("11_357wy")]
 
-[node name="SplashParticles" type="GPUParticles3D" parent="."]
+[node name="SplashParticles" type="GPUParticles3D" parent="." unique_id=1687166165]
 emitting = false
 amount = 20
 lifetime = 2.0

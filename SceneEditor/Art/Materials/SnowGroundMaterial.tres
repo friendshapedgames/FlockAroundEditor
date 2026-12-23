@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://1svcc2b0tkxm"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1svcc2b0tkxm"]
 
 [ext_resource type="Texture2D" uid="uid://dqvao2je36whi" path="res://Art/Textures/snow_ground.png" id="1_5s8mc"]
 

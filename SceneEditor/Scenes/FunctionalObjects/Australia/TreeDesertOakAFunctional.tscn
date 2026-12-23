@@ -140,7 +140,6 @@ transform = Transform3D(3.1, 0, 0, 0, 3.1, 0, 0, 0, 3.1, 0, 0, 0)
 [node name="Cube" type="MeshInstance3D" parent="ScaleRoot" unique_id=100388723]
 transform = Transform3D(0.129, 0, 0, 0, 0.129, 0, 0, 0, 0.129, -0.014472008, 0.13068771, -0.044519424)
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 
 [node name="TreeRustleSound" parent="ScaleRoot/Cube" unique_id=1378059247 instance=ExtResource("5_wu2pq")]
 transform = Transform3D(2.500625, 0, 0, 0, 2.500625, 0, 0, 0, 2.500625, 0.11218612, 17.999672, 0.34511185)

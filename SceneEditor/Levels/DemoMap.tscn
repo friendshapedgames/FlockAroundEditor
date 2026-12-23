@@ -325,7 +325,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_17f8x")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }]
@@ -1008,9 +1008,6 @@ albedo_texture = ExtResource("64_1ubbd")
 disable_receive_shadows = true
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_v75gc"]
 material = SubResource("StandardMaterial3D_6du3m")
@@ -1275,10 +1272,10 @@ point_count = 5
 
 [node name="demoTerrain" parent="." unique_id=783027572 instance=ExtResource("1_v25no")]
 
-[node name="collider mesh" parent="demoTerrain" index="26" unique_id=1481415592]
+[node name="collider mesh" parent="demoTerrain" index="26" unique_id=1804522265]
 visible = false
 
-[node name="Cube_059" parent="demoTerrain" index="27" unique_id=50056151]
+[node name="Cube_059" parent="demoTerrain" index="27" unique_id=171473640]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.092, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="demoTerrain/Cube_059" index="0" unique_id=362033316]
@@ -1287,19 +1284,19 @@ collision_layer = 3
 [node name="CollisionShape3D" type="CollisionShape3D" parent="demoTerrain/Cube_059/StaticBody3D" unique_id=536760317]
 shape = SubResource("ConcavePolygonShape3D_ptg75")
 
-[node name="colliderBottom" parent="demoTerrain" index="66" unique_id=1227607885]
+[node name="colliderBottom" parent="demoTerrain" index="66" unique_id=1826681248]
 visible = false
 
-[node name="colliderTop" parent="demoTerrain" index="67" unique_id=252353637]
+[node name="colliderTop" parent="demoTerrain" index="67" unique_id=1458667446]
 visible = false
 
-[node name="WaterfallCliff_017" parent="demoTerrain" index="82" unique_id=884517140]
+[node name="WaterfallCliff_017" parent="demoTerrain" index="82" unique_id=1677533663]
 surface_material_override/1 = ExtResource("43_chtg1")
 
-[node name="WaterfallCliff_019" parent="demoTerrain" index="84" unique_id=1595206440]
+[node name="WaterfallCliff_019" parent="demoTerrain" index="84" unique_id=585660808]
 surface_material_override/1 = ExtResource("43_chtg1")
 
-[node name="collider mesh_001" parent="demoTerrain" index="86" unique_id=2061632095]
+[node name="collider mesh_001" parent="demoTerrain" index="86" unique_id=44026268]
 visible = false
 
 [node name="GroundHangout-Woodland" parent="demoTerrain" unique_id=2037983523 instance=ExtResource("3_v25no")]
@@ -1864,7 +1861,6 @@ transform = Transform3D(0.8600004, 0, 2.9802322e-08, 0, 0.86, 0, -2.9802322e-08,
 [node name="Mesh" type="MeshInstance3D" parent="Woodland/BushDeco/TreeAFunctional13" unique_id=141179416]
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("14_2vsbf")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="Woodland/BushDeco/TreeAFunctional13" unique_id=1699978189]
@@ -1949,7 +1945,6 @@ transform = Transform3D(0.5871445, 0, -0.6283806, 0, 0.86, 0, 0.6283806, 0, 0.58
 [node name="Mesh" type="MeshInstance3D" parent="Woodland/BushDeco/TreeAFunctional16" unique_id=826984830]
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("14_2vsbf")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="Woodland/BushDeco/TreeAFunctional16" unique_id=1853123516]
@@ -2031,7 +2026,6 @@ transform = Transform3D(0.8600004, 0, 2.9802322e-08, 0, 0.86, 0, -2.9802322e-08,
 [node name="Mesh" type="MeshInstance3D" parent="Woodland/BushDeco/TreeAFunctional15" unique_id=1780427849]
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("14_2vsbf")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="Woodland/BushDeco/TreeAFunctional15" unique_id=1142799425]
@@ -2113,7 +2107,6 @@ transform = Transform3D(-0.03839749, 0, 0.85914266, 0, 0.86, 0, -0.85914266, 0, 
 [node name="Mesh" type="MeshInstance3D" parent="Woodland/BushDeco/TreeAFunctional14" unique_id=1650216544]
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("14_2vsbf")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="Woodland/BushDeco/TreeAFunctional14" unique_id=1627165282]
@@ -5251,7 +5244,7 @@ transform = Transform3D(-1.0739627, 0, 3.134493, 0, 3, 0, -1.3817035, 0, -2.4363
 [node name="hillB" parent="Woodland/Terrain" unique_id=352627720 instance=ExtResource("39_e78mg")]
 transform = Transform3D(0.33214465, 0, 0.9432285, 0, 1, 0, -0.9432285, 0, 0.33214465, 86.65806, -1.0208442, 23.770905)
 
-[node name="Cube" parent="Woodland/Terrain/hillB" index="0" unique_id=2028223037]
+[node name="Cube" parent="Woodland/Terrain/hillB" index="0" unique_id=1565012732]
 transform = Transform3D(0.97399575, 0, 0.2265663, 0, 1, 0, -0.2265663, 0, 0.97399575, 5.666868, -9.536743e-07, -2.0938263)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Woodland/Terrain/hillB/Cube" index="0" unique_id=139814085]
@@ -5287,87 +5280,70 @@ transform = Transform3D(-0.2897188, 0, 0.40750828, 0, 0.5, 0, -0.40750828, 0, -0
 [node name="stone_largeF8" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=2133069688]
 transform = Transform3D(0.34832662, 0, -0.9373732, 0, 1, 0, 0.9373732, 0, 0.34832662, 89.50885, -0.39319897, -9.569955)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF9" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=2056328185]
 transform = Transform3D(-0.58031917, 0, 0.81438917, 0, 1, 0, -0.81438917, 0, -0.58031917, 87.95016, -0.32788277, -8.142287)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF10" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=130189523]
 transform = Transform3D(-0.58031917, 0, 0.81438917, 0, 1, 0, -0.81438917, 0, -0.58031917, 89.51096, -0.44651318, -7.507548)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatC4" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1975271053]
 transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 89.20084, -0.017658949, -8.408264)
 mesh = SubResource("ArrayMesh_828r0")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatC5" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1177538214]
 transform = Transform3D(-1.9932002, 0, 0.16478132, 0, 1, 0, -0.16478132, 0, -1.9932002, 88.261284, -0.017658949, -10.037324)
 mesh = SubResource("ArrayMesh_828r0")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB4" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=2109201763]
 transform = Transform3D(-1.0618212, 0, 1.6948557, 0, 1, 0, -1.6948557, 0, -1.0618212, 87.614, -0.048297048, -9.161416)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB5" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1196883724]
 transform = Transform3D(-1.7099686, 0, 1.0373077, 0, 1, 0, -1.0373077, 0, -1.7099686, 90.13288, -0.048297048, -8.747392)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd7" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1512687835]
 transform = Transform3D(-2.8081048, 0, -1.0557215, 0, 3, 0, 1.0557215, 0, -2.8081048, 93.45415, -0.040584803, -5.7868342)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd8" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=528634724]
 transform = Transform3D(-2.8081048, 0, -1.0557215, 0, 3, 0, 1.0557215, 0, -2.8081048, 94.16853, -0.040584803, -4.2867465)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd9" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1432122296]
 transform = Transform3D(-2.9384305, 0, -0.60467035, 0, 3, 0, 0.60467035, 0, -2.9384305, 94.92654, -0.040584803, -2.5567937)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd11" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1357385954]
 transform = Transform3D(-2.9384305, 0, -0.60467035, 0, 3, 0, 0.60467035, 0, -2.9384305, 90.489784, -0.040584803, 3.8183455)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd10" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=826547495]
 transform = Transform3D(1.4850119, 0, -2.6066723, 0, 3, 0, 2.6066723, 0, 1.4850119, 94.694496, -0.040584326, -1.213263)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner6" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=138955543]
 transform = Transform3D(0.6189704, 0, -2.9354515, 0, 3, 0, 2.9354515, 0, 0.6189704, 95.28736, -0.023291111, 1.7492206)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner9" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=1806912404]
 transform = Transform3D(2.8499167, 0, 0.93700385, 0, 3, 0, -0.93700385, 0, 2.8499167, 91.59388, -0.023290873, -7.560814)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner7" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=923401617]
 transform = Transform3D(-2.4090762, 0, 1.7878346, 0, 2.9999998, 0, -1.7878346, 0, -2.4090762, 92.80023, -0.023291111, 2.9557807)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner8" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=2099515128]
 transform = Transform3D(2.9998927, 0, -0.025395036, 0, 2.9999998, 0, 0.025395036, 0, 2.9998927, 92.31817, -0.023291111, 4.195055)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="WaterfallCliff_021" type="MeshInstance3D" parent="Woodland/Terrain" unique_id=2023414915]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.601, 0.76, 3.446)
 mesh = SubResource("ArrayMesh_8h1qg")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("43_chtg1")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Woodland/Terrain/WaterfallCliff_021" unique_id=311983404]
@@ -5788,7 +5764,7 @@ draw_pass_1 = SubResource("QuadMesh_bh5ku")
 [node name="statue_head2" parent="Blossom/Decoration" unique_id=1331073291 instance=ExtResource("47_cqcq0")]
 transform = Transform3D(-3.3841417, 0, 7.55685, 0, 8.28, 0, -7.55685, 0, -3.3841417, 106.33221, 32.584602, -42.688763)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Decoration/statue_head2/statue_head" parent_id_path=PackedInt32Array(1331073291, 458979169) index="0" unique_id=979493757]
+[node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Decoration/statue_head2/statue_head" parent_id_path=PackedInt32Array(1331073291, 1984115060) index="0" unique_id=979493757]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Blossom/Decoration/statue_head2/statue_head/StaticBody3D" unique_id=1364497095]
@@ -5799,62 +5775,50 @@ shape = SubResource("ConvexPolygonShape3D_rsu74")
 [node name="stone_largeF" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1904215557]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 46.61432, 15.065485, 55.419334)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF6" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=901144552]
 transform = Transform3D(0.5207057, 0, 1.931027, 0, 2, 0, -1.931027, 0, 0.5207057, 59.80088, 24.13551, -3.9991474)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF7" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=69834887]
 transform = Transform3D(-0.34065983, 0, 1.9707745, 0, 2, 0, -1.9707745, 0, -0.34065983, 65.2155, 24.13551, -14.725898)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF2" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=102757847]
 transform = Transform3D(-1.5910949, 0, 1.2117826, 0, 2, 0, -1.2117826, 0, -1.5910949, 38.30559, 15.065485, 44.205185)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF4" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1675339362]
 transform = Transform3D(-1.5910949, 0, 1.2117826, 0, 5.83, 0, -1.2117826, 0, -1.5910949, 44.406193, 14.793213, 38.77654)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF3" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1775921400]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 44.29466, 15.014318, 45.45726)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatC" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1686633392]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 47.732033, 15.454823, 45.543354)
 mesh = SubResource("ArrayMesh_828r0")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatC2" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1618197356]
 transform = Transform3D(4, 0, 0, 0, 27.73, 0, 0, 0, 4.375, 43.368225, 15.248081, 40.374214)
 mesh = SubResource("ArrayMesh_828r0")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=2066332548]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 47.185116, 15.395945, 41.838432)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB2" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=945957662]
 transform = Transform3D(-0.7852222, 0, 3.922171, 0, 20.465, 0, -3.922171, 0, -0.7852222, 44.815437, 15.347982, 41.82436)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="stone_largeF5" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1584539416]
 transform = Transform3D(1.981699, 0, 0.2699437, 0, 5.83, 0, -0.2699437, 0, 1.981699, 79.31062, 23.917927, -6.884015)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="stone_largeF8" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=498677734]
 transform = Transform3D(7.253018, 0, 1.2133968, 0, 12.323, 0, -0.9879939, 0, 8.907736, 84.3165, 31.210728, -40.693184)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_largeF8" unique_id=1790879482]
 collision_layer = 3
@@ -5865,7 +5829,6 @@ shape = SubResource("ConcavePolygonShape3D_3uqjv")
 [node name="stone_largeF9" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=23413705]
 transform = Transform3D(5.3123717, -7.035153, 3.4513636, 3.928628, 1.487133, -7.5075483, 3.1507118, 10.007567, 3.5418797, 80.01138, 22.633049, -28.998756)
 mesh = SubResource("ArrayMesh_x2tmg")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_largeF9" unique_id=816488229]
 collision_layer = 3
@@ -5876,17 +5839,14 @@ shape = SubResource("ConcavePolygonShape3D_3uqjv")
 [node name="stone_smallFlatC3" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1906868136]
 transform = Transform3D(-2.8259578, 0, -3.0962903, 0, 27.729998, 0, 2.830894, 0, -3.0908914, 78.91322, 24.372795, -8.747353)
 mesh = SubResource("ArrayMesh_828r0")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB3" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1844667919]
 transform = Transform3D(3.330564, 0, -2.2152524, 0, 20.464998, 0, 2.2152524, 0, 3.330564, 76.86448, 24.472696, -8.747639)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="stone_smallFlatB4" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=583228932]
 transform = Transform3D(1.5971825, -12.842982, 2.673524, 3.283557, -1.6360123, -2.2618577, 1.6331749, 15.849212, 1.9329417, 82.58037, 24.066818, -23.125286)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB4" unique_id=588403032]
 collision_layer = 3
@@ -5897,7 +5857,6 @@ shape = SubResource("ConcavePolygonShape3D_b7ynr")
 [node name="stone_smallFlatB10" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1483327759]
 transform = Transform3D(3.2948549, -11.065947, 0.6824838, 1.5737436, 6.7203817, -3.4348135, 1.6331748, 15.849211, 1.9329414, 47.69202, 4.6906734, 31.634848)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB10" unique_id=18266025]
 collision_layer = 3
@@ -5908,7 +5867,6 @@ shape = SubResource("ConcavePolygonShape3D_b7ynr")
 [node name="stone_smallFlatB9" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1686840402]
 transform = Transform3D(1.5971825, -12.842982, 2.673524, 3.283557, -1.6360123, -2.2618577, 1.6331749, 15.849212, 1.9329417, 82.58037, 30.2231, -23.125286)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB9" unique_id=1846549427]
 collision_layer = 3
@@ -5919,7 +5877,6 @@ shape = SubResource("ConcavePolygonShape3D_b7ynr")
 [node name="stone_smallFlatB5" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=321622484]
 transform = Transform3D(2.0717008, -17.479805, 0.18814069, -1.4058937, -3.3225286, 3.6880522, -3.1195378, -10.111052, -1.5371623, 85.127426, 22.910942, -20.990654)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB5" unique_id=1307536301]
 collision_layer = 3
@@ -5930,7 +5887,6 @@ shape = SubResource("ConcavePolygonShape3D_sieck")
 [node name="stone_smallFlatB7" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=122629004]
 transform = Transform3D(1.5008726, -17.60888, 1.3790213, -2.0039618, 2.5515065, 3.425701, -3.1195378, -10.111052, -1.5371623, 75.498726, 26.978653, -29.527296)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB7" unique_id=1358487820]
 collision_layer = 3
@@ -5941,7 +5897,6 @@ shape = SubResource("ConcavePolygonShape3D_sieck")
 [node name="stone_smallFlatB6" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=948855442]
 transform = Transform3D(2.0717008, -17.479805, 0.18814072, -2.2051344, -5.960043, 3.127352, -2.6163783, -8.817621, -2.4868183, 83.36853, 20.739767, -21.390116)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB6" unique_id=4295444]
 collision_layer = 3
@@ -5952,7 +5907,6 @@ shape = SubResource("ConcavePolygonShape3D_rx7go")
 [node name="stone_smallFlatB8" type="MeshInstance3D" parent="Blossom/Rocks" unique_id=1606466285]
 transform = Transform3D(2.0717008, -17.479805, 0.18814072, -2.2051344, -5.960043, 3.127352, -2.6163783, -8.817621, -2.4868183, 79.31867, 29.088573, -26.367054)
 mesh = SubResource("ArrayMesh_tcbj4")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blossom/Rocks/stone_smallFlatB8" unique_id=1092167632]
 collision_layer = 3
@@ -5975,57 +5929,46 @@ transform = Transform3D(-1.5533825, 0, 4.7525787, 0, 5, 0, -4.7525787, 0, -1.553
 [node name="path_stoneEnd2" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=391767969]
 transform = Transform3D(-0.6635215, 0, -0.7481575, 0, 0.99999976, 0, 0.7481575, 0, -0.6635215, 4.8997736, 1.787821, 5.289732)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd3" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=2130794250]
 transform = Transform3D(-0.6635215, 0, -0.7481575, 0, 0.99999976, 0, 0.7481575, 0, -0.6635215, 5.8491845, 1.787821, 5.9008584)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd4" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=396045694]
 transform = Transform3D(-0.849451, 0, -0.527668, 0, 0.99999976, 0, 0.527668, 0, -0.849451, 6.4735246, 1.7878206, 7.212003)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd7" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=1255465355]
 transform = Transform3D(-0.849451, 0, -0.52766806, 0, 0.99999976, 0, 0.52766806, 0, -0.849451, 10.3791485, 3.3582451, 11.472351)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd12" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=1158809736]
 transform = Transform3D(0.46740586, 0, -0.8840433, 0, 0.99999976, 0, 0.8840433, 0, 0.46740586, 9.885944, 3.3582451, 10.8107395)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd8" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=2027697076]
 transform = Transform3D(-0.849451, 0, -0.52766806, 0, 0.99999976, 0, 0.52766806, 0, -0.849451, 10.704136, 3.3582451, 11.939301)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd9" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=2080172924]
 transform = Transform3D(-0.99551296, 0, 0.09462929, 0, 0.99999976, 0, -0.09462929, 0, -0.99551296, 11.530277, 3.3582451, 14.601343)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd10" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=1218175089]
 transform = Transform3D(-0.99551296, 0, 0.09462924, 0, 0.99999976, 0, -0.09462924, 0, -0.99551296, 11.511768, 3.3582451, 14.005503)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd11" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=776459606]
 transform = Transform3D(-0.995513, 0, 0.0946292, 0, 0.99999976, 0, -0.0946292, 0, -0.995513, 11.451691, 3.3582451, 13.385834)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd5" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=2050593960]
 transform = Transform3D(-0.65323555, 0, -0.757155, 0, 0.99999976, 0, 0.757155, 0, -0.65323555, 6.930043, 1.7878206, 7.4428678)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneEnd6" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneEnd5" unique_id=1825164758]
 transform = Transform3D(-0.5957488, 0, 0.8031712, 0, 0.99999976, 0, -0.8031712, 0, -0.5957488, 7.4017067, 1.7878206, 8.038792)
 mesh = SubResource("ArrayMesh_1ocaf")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner2" parent="Blossom/Rocks" unique_id=838690983 instance=ExtResource("49_lk4bl")]
 transform = Transform3D(4.41355, 0, -2.3495922, 0, 5, 0, 2.3495922, 0, 4.41355, 53.102776, 15.684649, 48.4858)
@@ -6039,27 +5982,22 @@ transform = Transform3D(-4.925712, 0, 0.8587004, 0, 4.9999995, 0, -0.8587004, 0,
 [node name="path_stoneCorner2" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneCorner4" unique_id=864005324]
 transform = Transform3D(-0.6635218, 0, -0.7481572, 0, 0.99999934, 0, 0.7481572, 0, -0.6635218, -3.2507694, 1.7878208, 7.355575)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner4" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneCorner4" unique_id=1512005598]
 transform = Transform3D(0.20632353, 0, -0.97848415, 0, 0.99999917, 0, 0.97848415, 0, 0.20632353, -4.129217, 1.7878203, 10.689437)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner6" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneCorner4" unique_id=328035360]
 transform = Transform3D(0.20632347, 0, -0.97848463, 0, 0.9999987, 0, 0.97848463, 0, 0.20632347, -6.7219305, 3.3499904, 15.664114)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner5" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneCorner4" unique_id=1871126931]
 transform = Transform3D(-0.8837579, 0, -0.4679451, 0, 0.999999, 0, 0.4679451, 0, -0.8837579, -5.024371, 1.7878203, 8.243952)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="path_stoneCorner3" type="MeshInstance3D" parent="Blossom/Rocks/path_stoneCorner4" unique_id=2052222922]
 transform = Transform3D(-0.2244916, 0, 0.9744762, 0, 0.9999987, 0, -0.9744762, 0, -0.2244916, -4.1649, 1.7878208, 7.984604)
 mesh = SubResource("ArrayMesh_484a1")
-skeleton = NodePath("")
 
 [node name="StaticBody3D-q" type="StaticBody3D" parent="Blossom/Rocks" unique_id=1770873413]
 collision_layer = 3
@@ -6432,7 +6370,7 @@ _biomeResource = 1759474129
 [node name="statue_ring2" parent="." unique_id=1652273991 instance=ExtResource("65_1xgik")]
 transform = Transform3D(1.654752, 0, -1.8739785, 0, 2.5, 0, 1.8739785, 0, 1.654752, 73.21784, 0.04999881, -57.17159)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="statue_ring2/statue_ring" parent_id_path=PackedInt32Array(1652273991, 442013089) index="0" unique_id=595020605]
+[node name="StaticBody3D" type="StaticBody3D" parent="statue_ring2/statue_ring" parent_id_path=PackedInt32Array(1652273991, 1848539145) index="0" unique_id=595020605]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="statue_ring2/statue_ring/StaticBody3D" unique_id=409451903]
@@ -6455,7 +6393,7 @@ transform = Transform3D(-4.1195974, 0, -9.1120205, 0, 10, 0, 9.1120205, 0, -4.11
 [node name="stone_tallA2" parent="Rocks" unique_id=872625375 instance=ExtResource("69_4expl")]
 transform = Transform3D(1.0000004, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, 1.0000004, -17.775408, -0.21987247, 0.048103333)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallA2/stone_tallA" parent_id_path=PackedInt32Array(872625375, 516881184) index="0" unique_id=1809923043]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallA2/stone_tallA" parent_id_path=PackedInt32Array(872625375, 1779263044) index="0" unique_id=1809923043]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallA2/stone_tallA/StaticBody3D" unique_id=1635362808]
@@ -6464,7 +6402,7 @@ shape = SubResource("ConcavePolygonShape3D_v25no")
 [node name="stone_tallA3" parent="Rocks" unique_id=41401786 instance=ExtResource("69_4expl")]
 transform = Transform3D(0.39303213, 0, 9.330002, 0, 4.2233653, 0, 2.5905473, 0, -1.4155283, -9.959415, -0.37377214, 1.9185908)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallA3/stone_tallA" parent_id_path=PackedInt32Array(41401786, 516881184) index="0" unique_id=872248936]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallA3/stone_tallA" parent_id_path=PackedInt32Array(41401786, 1779263044) index="0" unique_id=872248936]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallA3/stone_tallA/StaticBody3D" unique_id=96347717]
@@ -6476,7 +6414,7 @@ transform = Transform3D(2.7361705, 5.537845e-08, -8.565801, 4.756411e-07, 4.223,
 [node name="stone_tallC2" parent="Rocks" unique_id=712346731 instance=ExtResource("70_k8xkt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.722342, -0.4508422, -1.221874)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallC2/stone_tallC" parent_id_path=PackedInt32Array(712346731, 1391223753) index="0" unique_id=483978337]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallC2/stone_tallC" parent_id_path=PackedInt32Array(712346731, 323204946) index="0" unique_id=483978337]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallC2/stone_tallC/StaticBody3D" unique_id=22110126]
@@ -6485,7 +6423,7 @@ shape = SubResource("ConcavePolygonShape3D_anuon")
 [node name="stone_tallD2" parent="Rocks" unique_id=1472991609 instance=ExtResource("71_ootrq")]
 transform = Transform3D(1.6525704, 0, -1.1265042, 0, 2, 0, 1.1265042, 0, 1.6525704, -8.736837, -0.15829512, -3.1253548)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallD2/stone_tallD" parent_id_path=PackedInt32Array(1472991609, 1007549359) index="0" unique_id=158790521]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallD2/stone_tallD" parent_id_path=PackedInt32Array(1472991609, 1493074788) index="0" unique_id=158790521]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallD2/stone_tallD/StaticBody3D" unique_id=1358475264]
@@ -6494,7 +6432,7 @@ shape = SubResource("ConcavePolygonShape3D_m4nvi")
 [node name="stone_tallB2" parent="Rocks" unique_id=788853706 instance=ExtResource("72_7bnmi")]
 transform = Transform3D(1.5861927, 0, 4.7417293, 0, 4.9999995, 0, -4.7417293, 0, 1.5861927, -24.954216, 2.28897, 1.7533436)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallB2/stone_tallB" parent_id_path=PackedInt32Array(788853706, 796632559) index="0" unique_id=156596174]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallB2/stone_tallB" parent_id_path=PackedInt32Array(788853706, 283510620) index="0" unique_id=156596174]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallB2/stone_tallB/StaticBody3D" unique_id=1580871726]
@@ -6503,7 +6441,7 @@ shape = SubResource("ConcavePolygonShape3D_cbjfj")
 [node name="stone_tallB4" parent="Rocks" unique_id=102695551 instance=ExtResource("72_7bnmi")]
 transform = Transform3D(1.5861927, 0, 4.7417293, 0, 4.9999995, 0, -4.7417293, 0, 1.5861927, -6.224757, -0.855944, -5.4408045)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallB4/stone_tallB" parent_id_path=PackedInt32Array(102695551, 796632559) index="0" unique_id=1979839516]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallB4/stone_tallB" parent_id_path=PackedInt32Array(102695551, 283510620) index="0" unique_id=1979839516]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallB4/stone_tallB/StaticBody3D" unique_id=347695245]
@@ -6515,7 +6453,7 @@ transform = Transform3D(1.5861927, 0, 4.7417293, 0, 4.9999995, 0, -4.7417293, 0,
 [node name="cliff_large_stone2" parent="Rocks" unique_id=1301043928 instance=ExtResource("73_87spe")]
 transform = Transform3D(8.74975, 0, -4.8416843, 0, 2.9999998, 0, 4.8416843, 0, 8.74975, -23.648811, -0.16644803, -1.6720674)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/cliff_large_stone2/cliff_large_stone" parent_id_path=PackedInt32Array(1301043928, 1622721274) index="0" unique_id=1156830087]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/cliff_large_stone2/cliff_large_stone" parent_id_path=PackedInt32Array(1301043928, 26849172) index="0" unique_id=1156830087]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/cliff_large_stone2/cliff_large_stone/StaticBody3D" unique_id=570401955]
@@ -6524,7 +6462,7 @@ shape = SubResource("ConcavePolygonShape3D_flotj")
 [node name="cliff_large_stone3" parent="Rocks" unique_id=1747551574 instance=ExtResource("73_87spe")]
 transform = Transform3D(-8.993826, 0, 4.3716307, 0, 2.9999998, 0, -4.3716307, 0, -8.993826, -9.0816145, -0.16644803, -10.491183)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/cliff_large_stone3/cliff_large_stone" parent_id_path=PackedInt32Array(1747551574, 1622721274) index="0" unique_id=1907462737]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/cliff_large_stone3/cliff_large_stone" parent_id_path=PackedInt32Array(1747551574, 26849172) index="0" unique_id=1907462737]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/cliff_large_stone3/cliff_large_stone/StaticBody3D" unique_id=1629636937]
@@ -6533,7 +6471,7 @@ shape = SubResource("ConcavePolygonShape3D_lmycf")
 [node name="stone_tallI2" parent="Rocks" unique_id=123565548 instance=ExtResource("74_2niqu")]
 transform = Transform3D(5.000001, 0, -1.1920929e-07, 0, 5, 0, 1.1920929e-07, 0, 5.000001, -3.2117991, -0.58898616, 0.9185543)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI2/stone_tallI" parent_id_path=PackedInt32Array(123565548, 31473076) index="0" unique_id=1959957045]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI2/stone_tallI" parent_id_path=PackedInt32Array(123565548, 1478043641) index="0" unique_id=1959957045]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallI2/stone_tallI/StaticBody3D" unique_id=1909339968]
@@ -6542,7 +6480,7 @@ shape = SubResource("ConcavePolygonShape3D_0af3n")
 [node name="stone_tallI3" parent="Rocks" unique_id=244660733 instance=ExtResource("74_2niqu")]
 transform = Transform3D(-0.56436837, 0, -4.9680476, 0, 5, 0, 4.9680476, 0, -0.56436837, -4.1609974, -0.58898664, -1.9504681)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI3/stone_tallI" parent_id_path=PackedInt32Array(244660733, 31473076) index="0" unique_id=983566052]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI3/stone_tallI" parent_id_path=PackedInt32Array(244660733, 1478043641) index="0" unique_id=983566052]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallI3/stone_tallI/StaticBody3D" unique_id=336474662]
@@ -6551,7 +6489,7 @@ shape = SubResource("ConcavePolygonShape3D_ioem7")
 [node name="stone_tallI4" parent="Rocks" unique_id=2065597246 instance=ExtResource("74_2niqu")]
 transform = Transform3D(-0.5643685, 0, -4.968048, 0, 5, 0, 4.968048, 0, -0.5643685, -19.482166, 3.874302e-07, 1.6273851)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI4/stone_tallI" parent_id_path=PackedInt32Array(2065597246, 31473076) index="0" unique_id=1838724295]
+[node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_tallI4/stone_tallI" parent_id_path=PackedInt32Array(2065597246, 1478043641) index="0" unique_id=1838724295]
 collision_layer = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/stone_tallI4/stone_tallI/StaticBody3D" unique_id=1240268080]
@@ -6560,7 +6498,7 @@ shape = SubResource("ConcavePolygonShape3D_5halb")
 [node name="stone_largeF2" parent="Rocks" unique_id=1711238523 instance=ExtResource("75_xneph")]
 transform = Transform3D(1.0000004, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, 1.0000004, -16.185034, -0.33568698, 2.761003)
 
-[node name="stone_largeF" parent="Rocks/stone_largeF2" index="0" unique_id=1332642081]
+[node name="stone_largeF" parent="Rocks/stone_largeF2" index="0" unique_id=280642847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26123685, -0.17681062, -9.179245)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF2/stone_largeF" index="0" unique_id=961871096]
@@ -6572,7 +6510,6 @@ shape = SubResource("ConcavePolygonShape3D_782bi")
 [node name="stone_largeF2" type="MeshInstance3D" parent="Rocks/stone_largeF2" unique_id=589952576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.514395, -0.049999654, -9.05534)
 mesh = SubResource("ArrayMesh_tvjl5")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF2/stone_largeF2" unique_id=692159449]
 collision_layer = 3
@@ -6583,7 +6520,7 @@ shape = SubResource("ConcavePolygonShape3D_s2bxt")
 [node name="stone_largeF4" parent="Rocks" unique_id=178563094 instance=ExtResource("75_xneph")]
 transform = Transform3D(-1.9988117, 0, 0.06896162, 0, 2, 0, -0.06896162, 0, -1.9988117, -13.016622, 0.5989692, 11.457701)
 
-[node name="stone_largeF" parent="Rocks/stone_largeF4" index="0" unique_id=1332642081]
+[node name="stone_largeF" parent="Rocks/stone_largeF4" index="0" unique_id=280642847]
 transform = Transform3D(0.5000001, 0, -4.4703484e-08, 0, 0.5, 0, 4.4703484e-08, 0, 0.5000001, 0.22133374, -0.56500447, 7.7920933)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF4/stone_largeF" index="0" unique_id=1601734726]
@@ -6595,7 +6532,6 @@ shape = SubResource("ConcavePolygonShape3D_bqplj")
 [node name="stone_largeF3" type="MeshInstance3D" parent="Rocks/stone_largeF4" unique_id=1697874902]
 transform = Transform3D(1.0000002, 0, -2.3841858e-07, 0, 1, 0, 2.3841858e-07, 0, 1.0000002, 6.3815494, 1.0868149, 7.171642)
 mesh = SubResource("ArrayMesh_6tt3q")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF4/stone_largeF3" unique_id=1386894712]
 collision_layer = 3
@@ -6606,7 +6542,6 @@ shape = SubResource("ConcavePolygonShape3D_8e5hf")
 [node name="stone_largeF4" type="MeshInstance3D" parent="Rocks/stone_largeF4" unique_id=534622479]
 transform = Transform3D(0.99363935, 0, -0.11261392, 0, 1, 0, 0.11261392, 0, 0.99363935, 5.4468365, 1.0259341, 10.320014)
 mesh = SubResource("ArrayMesh_6tt3q")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF4/stone_largeF4" unique_id=50390881]
 collision_layer = 3
@@ -6617,7 +6552,6 @@ shape = SubResource("ConcavePolygonShape3D_o3xmo")
 [node name="stone_largeF2" type="MeshInstance3D" parent="Rocks/stone_largeF4" unique_id=1353999599]
 transform = Transform3D(0.064749524, -0.85851926, 0.508677, 0.8818318, 0.28782853, 0.37353432, -0.46709824, 0.42438102, 0.7757065, 6.570837, -0.6966626, 8.022867)
 mesh = SubResource("ArrayMesh_tvjl5")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF4/stone_largeF2" unique_id=1486089866]
 collision_layer = 3
@@ -6628,7 +6562,7 @@ shape = SubResource("ConcavePolygonShape3D_t6o85")
 [node name="stone_largeF3" parent="Rocks" unique_id=1079935580 instance=ExtResource("75_xneph")]
 transform = Transform3D(0.2000001, 0, 0, 0, 0.2, 0, 0, 0, 0.2000001, -13.516686, 0.582022, 10.344915)
 
-[node name="stone_largeF" parent="Rocks/stone_largeF3" index="0" unique_id=1332642081]
+[node name="stone_largeF" parent="Rocks/stone_largeF3" index="0" unique_id=280642847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.756721, -4.149583, -55.31327)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_largeF3/stone_largeF" index="0" unique_id=1857702584]
@@ -6640,7 +6574,7 @@ shape = SubResource("ConcavePolygonShape3D_0ms5g")
 [node name="stone_smallFlatC2" parent="Rocks" unique_id=1939675523 instance=ExtResource("76_vy5od")]
 transform = Transform3D(-0.21401943, 0, 0.9768299, 0, 1, 0, -0.9768299, 0, -0.21401943, -13.809749, 0.67528707, 9.953558)
 
-[node name="stone_smallFlatC" parent="Rocks/stone_smallFlatC2" index="0" unique_id=1299581867]
+[node name="stone_smallFlatC" parent="Rocks/stone_smallFlatC2" index="0" unique_id=1455545932]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.910445, -0.94334674, 6.172998)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_smallFlatC2/stone_smallFlatC" index="0" unique_id=1908694425]
@@ -6652,7 +6586,7 @@ shape = SubResource("ConcavePolygonShape3D_hurtq")
 [node name="stone_smallFlatB2" parent="Rocks" unique_id=366239427 instance=ExtResource("77_kip38")]
 transform = Transform3D(1.0000004, 0, -5.9604645e-08, 0, 1, 0, 5.9604645e-08, 0, 1.0000004, -14.052174, 0.69161, 10.3233795)
 
-[node name="stone_smallFlatB" parent="Rocks/stone_smallFlatB2" index="0" unique_id=2091551462]
+[node name="stone_smallFlatB" parent="Rocks/stone_smallFlatB2" index="0" unique_id=1634198768]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.915278, -0.9292965, -12.182989)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Rocks/stone_smallFlatB2/stone_smallFlatB" index="0" unique_id=1218146486]
@@ -6951,7 +6885,6 @@ shape = SubResource("BoxShape3D_rr2e6")
 
 [node name="BlossomWater" parent="." unique_id=1114300509 instance=ExtResource("4_782bi")]
 transform = Transform3D(4.545926, 0, -2.0819595, 0, 2, 0, 2.0819595, 0, 4.545926, 65.86435, 24.300978, -7.383734)
-skeleton = NodePath("")
 
 [node name="FallTreeCFunctional9" parent="." unique_id=655014908 instance=ExtResource("83_rr2e6")]
 transform = Transform3D(0.7353505, 0, 0.14751169, 0, 0.75, 0, -0.14751169, 0, 0.7353505, 75.28063, -0.6971173, -60.228386)

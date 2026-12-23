@@ -13,4 +13,3 @@ transform = Transform3D(-1.09278474e-07, 0, 2.5, 0, 2.5, 0, -2.5, 0, -1.09278474
 
 [node name="AttachPoint" parent="." unique_id=1206328726 instance=ExtResource("3_24hea")]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 1.0587912e-22, 1, 0, 0.66596144, 5.248792e-16)
-_perchPointType = 4191031092

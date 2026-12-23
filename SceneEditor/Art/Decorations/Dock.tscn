@@ -11,10 +11,10 @@ data = PackedVector3Array(-1.5455999, -0.22399999, 12.3159, -1.5455999, 0.369, -
 
 [node name="dock2" parent="." unique_id=2028609649 instance=ExtResource("1_a8m0e")]
 
-[node name="dock" parent="dock2" index="0" unique_id=2132808067]
+[node name="dock" parent="dock2" index="0" unique_id=1760174154]
 surface_material_override/0 = ExtResource("2_4cx44")
 
-[node name="collider mesh" parent="dock2" index="1" unique_id=430588106]
+[node name="collider mesh" parent="dock2" index="1" unique_id=2017146178]
 visible = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="dock2/collider mesh" index="0" unique_id=1659914791]

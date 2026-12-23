@@ -67,7 +67,7 @@ texture = ExtResource("4_ufir0")
 [node name="ThinBushA" parent="." unique_id=1552758060 instance=ExtResource("5_si1sx")]
 transform = Transform3D(2.455, 0, 0, 0, 2.455, 0, 0, 0, 2.455, 0, 0, 0)
 
-[node name="Cube" parent="ThinBushA" index="0" unique_id=1188473950]
+[node name="Cube" parent="ThinBushA" index="0" unique_id=1151567080]
 transform = Transform3D(1, 0, 0, 0, 0.94, 0, 0, 0, 1, 0, 0, 0)
 surface_material_override/0 = SubResource("StandardMaterial3D_jl3jb")
 

@@ -4,8 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://biofc1lvxlyja" path="res://Art/EMU/CollidersAndPerches/RoundBushCollidersAndPerches.tscn" id="3_sf8it"]
 [ext_resource type="PackedScene" uid="uid://b16ljxse4ug3x" path="res://Scenes/FunctionalObjects/TreeRustleSound.tscn" id="4_ajra2"]
 [ext_resource type="PackedScene" uid="uid://d3f6yqgdxa4ft" path="res://Art/EMU/Foliage/RoundBush.glb" id="4_sa76h"]
-[ext_resource type="Material" path="res://Art/EMU/Materials/DesertHedgeInsideMaterial.tres" id="5_23aa1"]
-[ext_resource type="Material" path="res://Art/EMU/Materials/DesertHedgeMaterial.tres" id="6_rj3ct"]
+[ext_resource type="Material" uid="uid://b8kdvvy5cmnxh" path="res://Art/EMU/Materials/DesertHedgeInsideMaterial.tres" id="5_23aa1"]
+[ext_resource type="Material" uid="uid://c73x0mk6c60af" path="res://Art/EMU/Materials/DesertHedgeMaterial.tres" id="6_rj3ct"]
 
 [node name="DesertRoundBush" type="Node3D" unique_id=2027971467]
 script = ExtResource("1_qhp4q")
@@ -19,10 +19,10 @@ _sounds = 3979869880
 
 [node name="RoundBush" parent="." unique_id=434543496 instance=ExtResource("4_sa76h")]
 
-[node name="inside" parent="RoundBush" index="0" unique_id=897275740]
+[node name="inside" parent="RoundBush" index="0" unique_id=903841115]
 surface_material_override/0 = ExtResource("5_23aa1")
 
-[node name="outside" parent="RoundBush" index="1" unique_id=1352239583]
+[node name="outside" parent="RoundBush" index="1" unique_id=1631259863]
 surface_material_override/0 = ExtResource("6_rj3ct")
 
 [node name="SpawnOffset" type="Node3D" parent="." unique_id=799553150]

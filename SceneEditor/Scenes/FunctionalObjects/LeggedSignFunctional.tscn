@@ -9,7 +9,7 @@ data = PackedVector3Array(1.2947, 0.35869998, -0.2157, 1.732, 0.8391, -0.2157, 1
 
 [node name="LeggedSign" parent="." unique_id=1746900334 instance=ExtResource("1_w80ay")]
 
-[node name="collider mesh" parent="LeggedSign" index="0"]
+[node name="collider mesh" parent="LeggedSign" index="0" unique_id=5106662]
 visible = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="LeggedSign/collider mesh" index="0" unique_id=2081309343]

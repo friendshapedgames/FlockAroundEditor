@@ -18,15 +18,15 @@ uv1_scale = Vector3(10, 10, 10)
 [sub_resource type="BoxMesh" id="BoxMesh_fkx6t"]
 size = Vector3(1, 0.01, 1)
 
-[node name="BushHangout" type="Area3D"]
+[node name="BushHangout" type="Area3D" unique_id=1043491176]
 script = ExtResource("1_m1e2g")
 _perchPointType = 495710309
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1474194008]
 shape = SubResource("BoxShape3D_fkx6t")
 debug_color = Color(0.8900529, 0.22576487, 0.5901861, 1)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=660136144]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03268768, 0)
 material_override = SubResource("StandardMaterial3D_lfquy")
 mesh = SubResource("BoxMesh_fkx6t")

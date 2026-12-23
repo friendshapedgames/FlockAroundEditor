@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dd0yt5rk6evvu"]
+[gd_scene format=3 uid="uid://dd0yt5rk6evvu"]
 
 [ext_resource type="Script" uid="uid://bl112wvru57kq" path="res://Scripts/Core/BiomeZone.cs" id="1_1dx0i"]
 [ext_resource type="Texture2D" uid="uid://chajq4cawvxc3" path="res://Art/BiomeIcons/IconFall.png" id="2_1dx0i"]
@@ -16,14 +16,14 @@ uv1_world_triplanar = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hbltj"]
 
-[node name="FallBiomeZone" type="Area3D"]
+[node name="FallBiomeZone" type="Area3D" unique_id=968201392]
 script = ExtResource("1_1dx0i")
 _biomeResource = 2333426325
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1301479095]
 mesh = SubResource("BoxMesh_5u5q0")
 surface_material_override/0 = SubResource("StandardMaterial3D_k8fmg")
 script = ExtResource("3_b1sf5")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=932538909]
 shape = SubResource("BoxShape3D_hbltj")

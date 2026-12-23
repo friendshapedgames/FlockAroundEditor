@@ -20,7 +20,7 @@ transform = Transform3D(0.3767204, 0, -0.27537382, 0, 0.73, 0, 0.07941492, 0, 1.
 
 [node name="DesertRockC" parent="." unique_id=425737993 instance=ExtResource("2_rwkd3")]
 
-[node name="Cylinder_001" parent="DesertRockC" index="0" unique_id=1290744860]
+[node name="Cylinder_001" parent="DesertRockC" index="0" unique_id=1546053083]
 surface_material_override/0 = ExtResource("3_rwkd3")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="DesertRockC/Cylinder_001" index="0" unique_id=1620206702]

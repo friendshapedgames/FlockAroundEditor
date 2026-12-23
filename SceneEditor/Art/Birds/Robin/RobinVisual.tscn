@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://nks77uquirb3"]
+[gd_scene format=3 uid="uid://nks77uquirb3"]
 
 [ext_resource type="Script" uid="uid://dqdubq8x6cxtx" path="res://Scripts/Birds/BirdVisuals.cs" id="1_i31dh"]
 [ext_resource type="Texture2D" uid="uid://cmvdyd5as1bmt" path="res://Art/Birds/Robin/RobinBody.png" id="2_wnakf"]
@@ -98,23 +98,21 @@ _data = {
 &"idle": SubResource("Animation_qo1os")
 }
 
-[node name="BirdVisual" type="Node3D"]
+[node name="BirdVisual" type="Node3D" unique_id=172124736]
 script = ExtResource("1_i31dh")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_qo1os")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=537384945]
+libraries/ = SubResource("AnimationLibrary_qo1os")
 
-[node name="ScaleRoot" type="Node3D" parent="."]
+[node name="ScaleRoot" type="Node3D" parent="." unique_id=1318965686]
 
-[node name="Body" type="Sprite3D" parent="ScaleRoot"]
+[node name="Body" type="Sprite3D" parent="ScaleRoot" unique_id=2124735253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4514189, 0)
 alpha_cut = 2
 texture = ExtResource("2_wnakf")
 hframes = 5
 
-[node name="Head" type="Sprite3D" parent="ScaleRoot"]
+[node name="Head" type="Sprite3D" parent="ScaleRoot" unique_id=1590244730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5049237, 1.3781985, 0.26289582)
 alpha_cut = 2
 texture = ExtResource("3_wnakf")

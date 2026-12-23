@@ -93,7 +93,6 @@ script = ExtResource("1_sm0l1")
 transform = Transform3D(0.12418771, 0, 0, 0, 0.12418771, 0, 0, 0, 0.12418771, -0.014472008, 0.13068771, -0.044519424)
 layers = 2
 mesh = SubResource("ArrayMesh_m6efr")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("1_08jhi")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="." unique_id=1227141289]

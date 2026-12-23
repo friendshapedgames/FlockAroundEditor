@@ -62,20 +62,20 @@ shape = SubResource("ConcavePolygonShape3D_2aygc")
 [node name="birdsnowman" parent="." unique_id=1187894117 instance=ExtResource("2_t66aw")]
 transform = Transform3D(0.545, 0, 0, 0, 0.545, 0, 0, 0, 0.545, 0, 0.030681372, 0)
 
-[node name="Cube" parent="birdsnowman" index="0"]
+[node name="Cube" parent="birdsnowman" index="0" unique_id=493030723]
 surface_material_override/0 = SubResource("StandardMaterial3D_e2qwc")
 
 [node name="birdsnowman2" parent="." unique_id=1110302339 instance=ExtResource("2_t66aw")]
 transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, 0, 0.07194185, 0.0590384)
 
-[node name="Cube" parent="birdsnowman2" index="0"]
+[node name="Cube" parent="birdsnowman2" index="0" unique_id=493030723]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.16410755, 0)
 surface_material_override/0 = ExtResource("2_e2qwc")
 
 [node name="birdsnowman3" parent="." unique_id=897816712 instance=ExtResource("2_t66aw")]
 transform = Transform3D(0.73, 0, 0, 0, 0.693, 0, 0, 0, 0.73, 0, 0.06533431, 0.07349658)
 
-[node name="Cube" parent="birdsnowman3" index="0"]
+[node name="Cube" parent="birdsnowman3" index="0" unique_id=493030723]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4647056, 0.05258726)
 surface_material_override/0 = SubResource("StandardMaterial3D_e8bpx")
 

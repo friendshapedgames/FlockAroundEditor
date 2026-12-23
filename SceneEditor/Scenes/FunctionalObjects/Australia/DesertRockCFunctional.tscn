@@ -20,7 +20,7 @@ transform = Transform3D(0.3767204, 0, -0.27537382, 0, 0.73, 0, 0.07941492, 0, 1.
 
 [node name="DesertRockC" parent="." unique_id=425737993 instance=ExtResource("2_y0cct")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="DesertRockC/Cylinder_001" parent_id_path=PackedInt32Array(425737993, 1571691900) index="0" unique_id=1620206702]
+[node name="StaticBody3D" type="StaticBody3D" parent="DesertRockC/Cylinder_001" parent_id_path=PackedInt32Array(425737993, 1546053083) index="0" unique_id=1620206702]
 collision_layer = 3
 physics_material_override = ExtResource("4_kcjqb")
 

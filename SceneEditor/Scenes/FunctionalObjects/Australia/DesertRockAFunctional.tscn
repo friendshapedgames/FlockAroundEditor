@@ -14,7 +14,7 @@ script = ExtResource("1_wt6h0")
 
 [node name="DesertRockA" parent="." unique_id=1893562450 instance=ExtResource("1_w7a6i")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="DesertRockA/RockA" parent_id_path=PackedInt32Array(1893562450, 1962839150) index="0" unique_id=1480229443]
+[node name="StaticBody3D" type="StaticBody3D" parent="DesertRockA/RockA" parent_id_path=PackedInt32Array(1893562450, 225514044) index="0" unique_id=1480229443]
 collision_layer = 3
 physics_material_override = ExtResource("3_g7gni")
 

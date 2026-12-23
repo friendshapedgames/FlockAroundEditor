@@ -367,52 +367,41 @@ data = PackedVector3Array(-8.1626, 0.18349999, 7.6654997, -6.5649, -0.3788, 8.41
 
 [node name="Icosphere" type="MeshInstance3D" parent="." unique_id=662704406]
 mesh = SubResource("ArrayMesh_f36ns")
-skeleton = NodePath("")
 
 [node name="Icosphere_001" type="MeshInstance3D" parent="." unique_id=271460974]
 mesh = SubResource("ArrayMesh_brbmq")
-skeleton = NodePath("")
 
 [node name="Icosphere_002" type="MeshInstance3D" parent="." unique_id=871775762]
 mesh = SubResource("ArrayMesh_ugy72")
-skeleton = NodePath("")
 
 [node name="Icosphere_003" type="MeshInstance3D" parent="." unique_id=390214954]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08070803, -0.077018976, 0.057775497)
 mesh = SubResource("ArrayMesh_6ihki")
-skeleton = NodePath("")
 
 [node name="Icosphere_004" type="MeshInstance3D" parent="." unique_id=1008118098]
 mesh = SubResource("ArrayMesh_k4avl")
-skeleton = NodePath("")
 
 [node name="Icosphere_005" type="MeshInstance3D" parent="." unique_id=680818655]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00846529, -0.009503603, 0.00011587143)
 layers = 2
 mesh = SubResource("ArrayMesh_i83g4")
-skeleton = NodePath("")
 
 [node name="Icosphere_006" type="MeshInstance3D" parent="." unique_id=1574887371]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.028014421, 0.058576822, -0.020808697)
 mesh = SubResource("ArrayMesh_2agq6")
-skeleton = NodePath("")
 
 [node name="Icosphere_007" type="MeshInstance3D" parent="." unique_id=1087223]
 mesh = SubResource("ArrayMesh_2hnuw")
-skeleton = NodePath("")
 
 [node name="Icosphere_008" type="MeshInstance3D" parent="." unique_id=1066930245]
 mesh = SubResource("ArrayMesh_av6np")
-skeleton = NodePath("")
 
 [node name="Icosphere_010" type="MeshInstance3D" parent="." unique_id=246338321]
 mesh = SubResource("ArrayMesh_cvgot")
-skeleton = NodePath("")
 
 [node name="Icosphere_011" type="MeshInstance3D" parent="." unique_id=1657754798]
 layers = 2
 mesh = SubResource("ArrayMesh_cprfk")
-skeleton = NodePath("")
 
 [node name="CliffA" type="Node3D" parent="." unique_id=1444400080]
 

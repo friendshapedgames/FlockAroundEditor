@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dh0efjmpfv5q4"]
+[gd_scene format=3 uid="uid://dh0efjmpfv5q4"]
 
 [ext_resource type="Material" uid="uid://dnshkkvmabrod" path="res://Art/Materials/hedgeMaterial.tres" id="2_eqgvf"]
 [ext_resource type="PackedScene" uid="uid://c0pcv83kg8oxb" path="res://Art/Decorations/Foliage/SimpleBushC.glb" id="3_uop6i"]
@@ -13,30 +13,30 @@ _data = {
 }
 point_count = 2
 
-[node name="LayeredHedge" type="Node3D"]
+[node name="LayeredHedge" type="Node3D" unique_id=1691870492]
 
-[node name="simplebushC" parent="." instance=ExtResource("3_uop6i")]
+[node name="simplebushC" parent="." unique_id=1189975563 instance=ExtResource("3_uop6i")]
 transform = Transform3D(0.805, 0, 0, 0, 0.61, 0, 0, 0, 1.17, 0.13222742, 0, 0.17879415)
 
-[node name="PerchPointPaths" type="Node3D" parent="."]
+[node name="PerchPointPaths" type="Node3D" parent="." unique_id=1687870807]
 script = ExtResource("4_rwc2s")
 _perchPointType = 1116200663
 
-[node name="Path3D" type="Path3D" parent="PerchPointPaths"]
+[node name="Path3D" type="Path3D" parent="PerchPointPaths" unique_id=342958962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26542082, 3.2567887, -0.20727623)
 curve = SubResource("Curve3D_v2fqd")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=641810945]
 
-[node name="SimpleBushE" parent="." instance=ExtResource("4_eqgvf")]
+[node name="SimpleBushE" parent="." unique_id=1618114405 instance=ExtResource("4_eqgvf")]
 
-[node name="Cube" parent="SimpleBushE" index="0"]
+[node name="Cube" parent="SimpleBushE" index="0" unique_id=1218918774]
 surface_material_override/0 = ExtResource("5_uop6i")
 
-[node name="SimpleBushE2" parent="." instance=ExtResource("4_eqgvf")]
+[node name="SimpleBushE2" parent="." unique_id=1719295721 instance=ExtResource("4_eqgvf")]
 transform = Transform3D(1.05, 0, 0, 0, 1.05, 0, 0, 0, 1.05, 0, 0, 0)
 
-[node name="Cube" parent="SimpleBushE2" index="0"]
+[node name="Cube" parent="SimpleBushE2" index="0" unique_id=1218918774]
 surface_material_override/0 = ExtResource("2_eqgvf")
 
 [editable path="SimpleBushE"]

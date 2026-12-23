@@ -14,7 +14,7 @@ script = ExtResource("1_2cef6")
 
 [node name="DesertRockA" parent="." unique_id=1893562450 instance=ExtResource("1_w7a6i")]
 
-[node name="RockA" parent="DesertRockA" index="0" unique_id=1962839150]
+[node name="RockA" parent="DesertRockA" index="0" unique_id=225514044]
 surface_material_override/0 = ExtResource("2_hnylj")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="DesertRockA/RockA" index="0" unique_id=153855437]

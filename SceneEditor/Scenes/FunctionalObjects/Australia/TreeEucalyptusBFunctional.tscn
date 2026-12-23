@@ -116,7 +116,7 @@ _sounds = 2608769045
 
 [node name="TreeEucalyptusTrunkB2" parent="." unique_id=984116082 instance=ExtResource("4_kc8ex")]
 
-[node name="Cube" parent="TreeEucalyptusTrunkB2" index="0" unique_id=833449797]
+[node name="Cube" parent="TreeEucalyptusTrunkB2" index="0" unique_id=121986701]
 surface_material_override/0 = ExtResource("5_w7fto")
 
 [editable path="TreeEucalyptusTrunkB2"]

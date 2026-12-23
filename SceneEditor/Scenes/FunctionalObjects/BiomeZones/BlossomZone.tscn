@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://rvci7wgqsbpg"]
+[gd_scene format=3 uid="uid://rvci7wgqsbpg"]
 
 [ext_resource type="Script" uid="uid://bl112wvru57kq" path="res://Scripts/Core/BiomeZone.cs" id="1_i8jqw"]
 [ext_resource type="Texture2D" uid="uid://72y4vhklo66v" path="res://Art/BiomeIcons/IconMeadow.png" id="2_i8jqw"]
@@ -16,15 +16,15 @@ uv1_world_triplanar = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hbltj"]
 
-[node name="BlossomBiomeZone" type="Area3D"]
+[node name="BlossomBiomeZone" type="Area3D" unique_id=1920866629]
 script = ExtResource("1_i8jqw")
 _biomeResource = 1190344053
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1880528410]
 mesh = SubResource("BoxMesh_5u5q0")
 surface_material_override/0 = SubResource("StandardMaterial3D_k8fmg")
 script = ExtResource("3_icybq")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1872326742]
 shape = SubResource("BoxShape3D_hbltj")
 debug_color = Color(0.9891928, 0.53312343, 0.7208437, 0.41960785)

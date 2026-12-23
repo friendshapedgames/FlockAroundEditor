@@ -27,13 +27,13 @@ script = ExtResource("1_o3s0d")
 [node name="simplebush3" parent="." unique_id=1385953243 instance=ExtResource("1_k6yqa")]
 transform = Transform3D(1.215, 0, 0, 0, 1.215, 0, 0, 0, 1.215, 0.110536575, 0, 0.15701628)
 
-[node name="Cube" parent="simplebush3" index="0" unique_id=143591390]
+[node name="Cube" parent="simplebush3" index="0" unique_id=2082022516]
 surface_material_override/0 = ExtResource("2_o3s0d")
 
 [node name="simplebush2" parent="." unique_id=889916202 instance=ExtResource("1_k6yqa")]
 transform = Transform3D(1.195, 0, 0, 0, 1.195, 0, 0, 0, 1.195, 0.110536575, 0, 0.15701628)
 
-[node name="Cube" parent="simplebush2" index="0" unique_id=143591390]
+[node name="Cube" parent="simplebush2" index="0" unique_id=2082022516]
 surface_material_override/0 = ExtResource("3_i0hfu")
 
 [node name="simplebushC" parent="." unique_id=536648574 instance=ExtResource("4_wp044")]

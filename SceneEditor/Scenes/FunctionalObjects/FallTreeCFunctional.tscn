@@ -77,7 +77,6 @@ transform = Transform3D(0.15516019, 0, 0, 0, 0.15516019, 0, 0, 0, 0.15516019, 0,
 layers = 2
 material_override = ExtResource("1_kq46k")
 mesh = SubResource("ArrayMesh_h1hmj")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kq46k")
 
 [node name="BlockLineOfSight" type="StaticBody3D" parent="." unique_id=663394116]

@@ -143,7 +143,7 @@ texture = ExtResource("2_2gmhe")
 [node name="TreeFort" parent="." unique_id=1996683965 instance=ExtResource("2_hqjuv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31469727, 0, 0.32495117)
 
-[node name="Cylinder" parent="TreeFort" index="0" unique_id=1196306653]
+[node name="Cylinder" parent="TreeFort" index="0" unique_id=1723012846]
 surface_material_override/0 = ExtResource("5_f1aem")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="TreeFort/Cylinder" index="0" unique_id=152291287]
@@ -152,7 +152,7 @@ collision_layer = 3
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TreeFort/Cylinder/StaticBody3D" unique_id=471993756]
 shape = SubResource("ConcavePolygonShape3D_tx7y0")
 
-[node name="Cylinder_001" parent="TreeFort" index="1" unique_id=629898343]
+[node name="Cylinder_001" parent="TreeFort" index="1" unique_id=731637352]
 surface_material_override/0 = ExtResource("5_f1aem")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="TreeFort/Cylinder_001" index="0" unique_id=1035326757]
@@ -161,7 +161,7 @@ collision_layer = 3
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TreeFort/Cylinder_001/StaticBody3D" unique_id=1780855942]
 shape = SubResource("ConcavePolygonShape3D_4r51t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="TreeFort/Cube" parent_id_path=PackedInt32Array(1996683965, 168448181) index="0" unique_id=207301726]
+[node name="StaticBody3D" type="StaticBody3D" parent="TreeFort/Cube" parent_id_path=PackedInt32Array(1996683965, 1894369019) index="0" unique_id=207301726]
 physics_material_override = ExtResource("5_lpnso")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TreeFort/Cube/StaticBody3D" unique_id=154480299]

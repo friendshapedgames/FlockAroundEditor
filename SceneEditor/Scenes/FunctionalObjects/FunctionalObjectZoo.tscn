@@ -434,7 +434,7 @@ transform = Transform3D(4.0347238, 0, 0, 0, 1, 0, 0, 0, 4.0347238, 18.096844, 9.
 [node name="Bird" parent="." unique_id=1220017257 instance=ExtResource("89_ytjsu")]
 transform = Transform3D(0.041788522, 0, -0.9991265, 0, 1, 0, 0.9991265, 0, 0.041788522, 7.6775584, 1.4516408, 10.5332)
 
-[node name="Body" parent="Bird/Billboard/BirdVisuals/ScaleRoot" index="0"]
+[node name="Body" parent="Bird/Billboard/BirdVisuals/ScaleRoot" parent_id_path=PackedInt32Array(1220017257, 2059139629, 1318965686) index="0" unique_id=2124735253]
 material_override = ExtResource("90_luwu4")
 
 [node name="TreeEucalyptusA" parent="." unique_id=1696470682 instance=ExtResource("91_68rk0")]

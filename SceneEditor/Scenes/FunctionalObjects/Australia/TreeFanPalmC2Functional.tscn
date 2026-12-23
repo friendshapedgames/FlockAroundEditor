@@ -95,7 +95,6 @@ texture = ExtResource("2_w100e")
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=49358444]
 transform = Transform3D(1, 0, 0, 0, 0.8, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_4qnbl")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("4_u638g")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_001" unique_id=1174952119]
